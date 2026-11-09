@@ -5,12 +5,14 @@ import React, { useState, useCallback } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-import { previewRehypePlugins } from "../../../lib/markdown/plugins";
 
 import CodeBlock from "./CodeBlock";
-import { BotIcon, CheckIcon, CopyIcon, UserIcon } from "./Icons";
+import { CheckIcon, CopyIcon, UserIcon } from "./Icons";
 import ToolCallCard from "./ToolCallCard";
+import { XIAOZHI_AVATAR } from "../../../lib/ai/xiaozhi-identity";
+import { previewRehypePlugins } from "../../../lib/markdown/plugins";
 import type { Message } from "../../../types/ai-chat";
+import SafeImage from "../../SafeImage";
 
 interface ChatMessageProps {
   message: Message;
@@ -51,18 +53,20 @@ const ChatMessage: React.FC<ChatMessageProps> = ({
   return (
     <div className={`ai-message ${isUser ? "user" : "assistant"}`}>
       <div className="ai-message-avatar" aria-hidden>
-        {isUser ? <UserIcon size={14} /> : <BotIcon size={14} />}
+        {isUser ? (
+          <UserIcon size={14} />
+        ) : (
+          <SafeImage
+            src={XIAOZHI_AVATAR}
+            alt=""
+            width={28}
+            height={28}
+            unoptimized
+          />
+        )}
       </div>
       <div className="ai-message-body">
-        {message.context && (
-          <div className="ai-message-context">
-            {message.context.mode === "article"
-              ? message.context.title
-              : message.context.mode === "site"
-                ? "全站文章"
-                : "普通对话"}
-          </div>
-        )}
+        <div className="ai-message-context">{isUser ? "访客" : "小知"}</div>
         {message.toolCalls && message.toolCalls.length > 0 && (
           <div className="ai-tool-calls">
             {message.toolCalls.map((toolCall) => (

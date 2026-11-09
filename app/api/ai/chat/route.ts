@@ -1,17 +1,20 @@
 import { NextRequest, NextResponse } from "next/server";
+
 import { createAgent, createMiddleware } from "langchain";
-import { SettingsRepository } from "@/lib/repositories/SettingsRepository";
-import { chatRequestSchema, textContent } from "@/lib/ai/protocol";
-import { createChatModel } from "@/lib/ai/model";
-import { buildChatContext } from "@/lib/ai/context";
-import { connectPublicMCP } from "@/lib/ai/mcp";
+
 import { abortable, requestScope } from "@/lib/ai/abort";
+import { buildChatContext } from "@/lib/ai/context";
 import { AIUsage, AIQuotaError, visitorAddress } from "@/lib/ai/limits";
+import { connectPublicMCP } from "@/lib/ai/mcp";
+import { createChatModel } from "@/lib/ai/model";
 import {
   Moderation,
   ModerationBlockedError,
   ModerationUnavailableError,
 } from "@/lib/ai/moderation";
+import { chatRequestSchema, textContent } from "@/lib/ai/protocol";
+import { askXiaozhi, xiaozhiConfigured } from "@/lib/ai/xiaozhi";
+import { SettingsRepository } from "@/lib/repositories/SettingsRepository";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -79,9 +82,10 @@ export async function POST(request: NextRequest) {
   }
   if (settings.ai_enabled !== true || settings.ai_assistant_enabled !== true)
     return NextResponse.json({ message: "AI 助手未启用" }, { status: 403 });
+  const useXiaozhi = xiaozhiConfigured();
   let model;
   try {
-    model = createChatModel(settings);
+    if (!useXiaozhi) model = createChatModel(settings);
   } catch {
     return NextResponse.json(
       { message: "AI 服务配置不完整，请联系管理员" },
@@ -169,7 +173,14 @@ export async function POST(request: NextRequest) {
           stage = "moderation";
           emit({ type: "status", text: "正在确认问题内容，请稍候" });
           await AIUsage.reserve(settings, ip, false);
-          await Moderation.check(settings, input.messages, abort.signal);
+          await Moderation.check(
+            settings,
+            input.messages,
+            abort.signal,
+            useXiaozhi
+              ? (signal) => askXiaozhi(input.messages, "", signal, "moderation")
+              : undefined,
+          );
         }
         abort.signal.throwIfAborted();
         stage = "context";
@@ -183,6 +194,23 @@ export async function POST(request: NextRequest) {
         );
         emit({ type: "sources", sources: context.sources });
         if (context.warning) emit({ type: "warning", text: context.warning });
+        if (useXiaozhi) {
+          stage = "xiaozhi";
+          if (input.mcpServerId)
+            emit({ type: "warning", text: "小知网站端仅使用公开文章资料。" });
+          await AIUsage.reserve(settings, ip, false);
+          emit({ type: "status", text: "小知正在想怎么回答你" });
+          const reply = await askXiaozhi(
+            input.messages,
+            context.text,
+            abort.signal,
+          );
+          outputLength = reply.length;
+          emit({ type: "text-delta", text: reply });
+          outcome = "complete";
+          emit({ type: "done" });
+          return;
+        }
         stage = "mcp";
         const mcp = await abortable(
           connectPublicMCP(input.mcpServerId, settings, abort.signal),
@@ -201,7 +229,7 @@ export async function POST(request: NextRequest) {
             ]
           : input.messages;
         const agent = createAgent({
-          model,
+          model: model!,
           systemPrompt,
           tools: mcp.tools,
           middleware: [

@@ -1,8 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 
-import { SettingsRepository } from "@/lib/repositories/SettingsRepository";
-import { MCPRepository } from "@/lib/repositories/MCPRepository";
 import { publicAIConfig, publicTools } from "@/lib/ai/config";
+import { xiaozhiConfigured } from "@/lib/ai/xiaozhi";
+import { XIAOZHI_AVATAR, XIAOZHI_WELCOME } from "@/lib/ai/xiaozhi-identity";
+import { MCPRepository } from "@/lib/repositories/MCPRepository";
+import { SettingsRepository } from "@/lib/repositories/SettingsRepository";
 
 export async function GET(request: NextRequest) {
   try {
@@ -23,14 +25,25 @@ export async function GET(request: NextRequest) {
     try {
       const settings = await SettingsRepository.getAISettings();
       const mcpRepo = new MCPRepository();
-      const mcpSettings = await mcpRepo.getMCPSettings();
+      const mcpSettings = xiaozhiConfigured()
+        ? { enabled: false, allowUserSelect: false }
+        : await mcpRepo.getMCPSettings();
 
       return NextResponse.json(
         {
           success: true,
           data: {
             ...publicAIConfig(settings),
+            ...(xiaozhiConfigured()
+              ? {
+                  ai_available: settings.ai_enabled === true,
+                  ai_assistant_name: "小知",
+                  ai_assistant_avatar: XIAOZHI_AVATAR,
+                  ai_assistant_welcome: XIAOZHI_WELCOME,
+                }
+              : {}),
             mcp_enabled:
+              !xiaozhiConfigured() &&
               mcpSettings.enabled &&
               Object.values(publicTools(settings)).some(
                 (names) => names.length > 0,

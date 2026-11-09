@@ -5,9 +5,10 @@ import {
   useCallback,
   type ChangeEvent,
 } from "react";
+
+import { AVAILABLE_COMMANDS } from "../components/AIChatWidget/constants";
 import { useArticle } from "../contexts/ArticleContext";
 import { readChatEvents, modelHistory } from "../lib/ai/protocol";
-import { AVAILABLE_COMMANDS } from "../components/AIChatWidget/constants";
 import type {
   Message,
   AIConfig,
@@ -16,7 +17,7 @@ import type {
   KnowledgeMode,
 } from "../types/ai-chat";
 
-const STORAGE_KEY = "blog-ai-chat-v2";
+const LEGACY_STORAGE_KEY = "blog-ai-chat-v2";
 const id = () => crypto.randomUUID();
 export function useAIChat() {
   const { article } = useArticle();
@@ -41,12 +42,17 @@ export function useAIChat() {
     messageId: string;
     controller: AbortController;
   } | null>(null);
-  const initialized = useRef(false);
   const filteredCommands = AVAILABLE_COMMANDS.filter((cmd) =>
     cmd.name.includes(input.toLowerCase().trim()),
   );
 
   useEffect(() => {
+    // Remove legacy history even if loading configuration fails.
+    try {
+      sessionStorage.removeItem(LEGACY_STORAGE_KEY);
+    } catch {
+      // Storage may be disabled; conversations still stay in memory.
+    }
     const controller = new AbortController();
     const load = async () => {
       try {
@@ -57,49 +63,19 @@ export function useAIChat() {
         const data = await response.json();
         if (!response.ok || !data.success) throw new Error();
         setConfig(data.data);
-        let restored: Message[] = [];
-        try {
-          const saved = JSON.parse(
-            sessionStorage.getItem(STORAGE_KEY) || "null",
-          );
-          if (
-            saved &&
-            Date.now() - saved.savedAt < 86400000 &&
-            Array.isArray(saved.messages)
-          ) {
-            restored = saved.messages
-              .filter(
-                (m: Message) =>
-                  typeof m.id === "string" &&
-                  ["user", "assistant"].includes(m.role) &&
-                  typeof m.content === "string",
-              )
-              .slice(-40)
-              .map((m: Message) => ({
-                ...m,
-                content: m.content.slice(0, 64000),
-                status: m.status === "streaming" ? "stopped" : m.status,
-              }));
-          }
-        } catch {
-          /* Storage may be disabled. */
-        }
         setMessages(
-          restored.length
-            ? restored
-            : data.data.ai_assistant_welcome
-              ? [
-                  {
-                    id: id(),
-                    role: "assistant",
-                    content: data.data.ai_assistant_welcome,
-                    local: true,
-                    status: "complete",
-                  },
-                ]
-              : [],
+          data.data.ai_assistant_welcome
+            ? [
+                {
+                  id: id(),
+                  role: "assistant",
+                  content: data.data.ai_assistant_welcome,
+                  local: true,
+                  status: "complete",
+                },
+              ]
+            : [],
         );
-        initialized.current = true;
         if (data.data.mcp_enabled) {
           const mcpResponse = await fetch("/api/mcp/list", {
             signal: controller.signal,
@@ -126,17 +102,6 @@ export function useAIChat() {
     };
   }, []);
 
-  useEffect(() => {
-    if (!initialized.current || busy) return;
-    try {
-      sessionStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify({ savedAt: Date.now(), messages: messages.slice(-40) }),
-      );
-    } catch {
-      /* Optional session recovery. */
-    }
-  }, [messages, busy]);
   useEffect(() => {
     setMode(article ? "article" : "none");
   }, [article?.id]);
@@ -185,7 +150,7 @@ export function useAIChat() {
         : [],
     );
     try {
-      sessionStorage.removeItem(STORAGE_KEY);
+      sessionStorage.removeItem(LEGACY_STORAGE_KEY);
     } catch {
       // Storage is optional in private browsing and embedded webviews.
     }

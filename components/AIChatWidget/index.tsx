@@ -1,12 +1,14 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
+
 import ChatInput from "./components/ChatInput";
 import ChatMessage from "./components/ChatMessage";
-import { BookIcon, BotIcon, CloseIcon, TrashIcon } from "./components/Icons";
+import { BookIcon, CloseIcon, TrashIcon } from "./components/Icons";
 import OptionsPanel from "./components/OptionsPanel";
 import SuggestionChips from "./components/SuggestionChips";
 import { getArticleSuggestions } from "./constants";
 import { useAIChat } from "../../hooks/useAIChat";
+import { XIAOZHI_AVATAR } from "../../lib/ai/xiaozhi-identity";
 import type { KnowledgeMode } from "../../types/ai-chat";
 import SafeImage from "../SafeImage";
 import "./AIChatWidget.css";
@@ -111,9 +113,9 @@ export default function AIChatWidget() {
       (!chat.config.ai_available || !chat.config.ai_assistant_enabled))
   )
     return null;
-  const name = chat.config?.ai_assistant_name || "AI 助手";
+  const name = "小知";
   const modes = [
-    { id: "none", name: "普通对话", description: "不检索博客" },
+    { id: "none", name: "随便聊聊", description: "和小知聊聊" },
     ...(chat.article
       ? [{ id: "article", name: "当前文章", description: "参考正在阅读的文章" }]
       : []),
@@ -141,7 +143,14 @@ export default function AIChatWidget() {
         aria-expanded={chat.isOpen}
         aria-controls="ai-chat-dialog"
       >
-        <BotIcon size={26} />
+        <SafeImage
+          src="/images/xiaozhi/standing-v1.png"
+          width={88}
+          height={112}
+          alt="小知"
+          unoptimized
+        />
+        <span className="xiaozhi-toggle-label">和小知聊聊</span>
       </button>
       {chat.isOpen && (
         <>
@@ -162,22 +171,18 @@ export default function AIChatWidget() {
             <div className="ai-chat-header">
               <div className="ai-chat-title">
                 <span className="ai-avatar">
-                  {chat.config?.ai_assistant_avatar ? (
-                    <SafeImage
-                      src={chat.config.ai_assistant_avatar}
-                      alt=""
-                      width={24}
-                      height={24}
-                      unoptimized
-                    />
-                  ) : (
-                    <BotIcon size={18} />
-                  )}
+                  <SafeImage
+                    src={XIAOZHI_AVATAR}
+                    alt=""
+                    width={42}
+                    height={42}
+                    unoptimized
+                  />
                 </span>
                 <div className="ai-header-info">
                   <span>{name}</span>
                   <span role="status" aria-live="polite">
-                    {chat.status}
+                    {chat.busy ? chat.status : "我在这里，慢慢聊"}
                   </span>
                 </div>
               </div>
@@ -186,7 +191,7 @@ export default function AIChatWidget() {
                   type="button"
                   className="ai-clear-btn"
                   onClick={chat.clearContext}
-                  aria-label="新建对话并清除本地记录"
+                  aria-label="清空本次对话"
                   title="新建对话"
                 >
                   <TrashIcon size={15} />
@@ -201,16 +206,16 @@ export default function AIChatWidget() {
                 </button>
               </div>
             </div>
-            <div className="ai-article-context">
-              <BookIcon size={14} />
-              <span className="context-text">
-                {chat.mode === "article"
-                  ? `当前文章：${chat.article?.title || "未选择"}`
-                  : chat.mode === "site"
-                    ? "知识来源：全站文章"
-                    : "普通对话 · 不检索博客"}
-              </span>
-            </div>
+            {chat.mode !== "none" && (
+              <div className="ai-article-context">
+                <BookIcon size={14} />
+                <span className="context-text">
+                  {chat.mode === "article"
+                    ? `当前文章：${chat.article?.title || "未选择"}`
+                    : "知识来源：全站文章"}
+                </span>
+              </div>
+            )}
             <div
               className="ai-chat-messages"
               ref={scrollRef}
@@ -221,19 +226,47 @@ export default function AIChatWidget() {
                 if (nearBottom.current) setHasNew(false);
               }}
             >
-              {chat.messages.map((msg) => (
-                <ChatMessage
-                  key={msg.id}
-                  message={msg}
-                  isStreaming={msg.status === "streaming"}
-                  isLastAssistant={msg.id === lastAssistant}
-                  onRegenerate={
-                    !chat.busy && msg.id === lastAssistant
-                      ? () => void chat.regenerate(msg.id)
-                      : undefined
-                  }
-                />
-              ))}
+              {!chat.messages.some((m) => m.role === "user") && (
+                <div className="xiaozhi-welcome">
+                  <SafeImage
+                    src="/images/xiaozhi/standing-v1.png"
+                    alt="银白短发、薄荷绿衣装的小知"
+                    width={82}
+                    height={106}
+                    unoptimized
+                  />
+                  <span className="xiaozhi-eyebrow">A LITTLE COMPANY</span>
+                  <h3>嗨，我是小知</h3>
+                  <p>陪你读一篇文章，也陪你想一会儿。</p>
+                </div>
+              )}
+              {chat.messages
+                .filter((msg) => !msg.local)
+                .map((msg) => (
+                  <ChatMessage
+                    key={msg.id}
+                    message={msg}
+                    isStreaming={msg.status === "streaming"}
+                    isLastAssistant={msg.id === lastAssistant}
+                    onRegenerate={
+                      !chat.busy && msg.id === lastAssistant
+                        ? () => void chat.regenerate(msg.id)
+                        : undefined
+                    }
+                  />
+                ))}
+              {!chat.article &&
+                !chat.messages.some((m) => m.role === "user") && (
+                  <SuggestionChips
+                    suggestions={[
+                      "介绍一下你自己吧",
+                      "陪我理一理今天的思路",
+                      "怎样更好地读懂一篇技术文章？",
+                    ]}
+                    onSend={(text) => void chat.sendMessage(text)}
+                    disabled={chat.busy}
+                  />
+                )}
               {chat.article &&
                 !chat.messages.some((m) => m.role === "user") && (
                   <SuggestionChips
@@ -310,7 +343,7 @@ export default function AIChatWidget() {
               {chat.useMCP
                 ? `工具：${chat.mcpServers.find((s) => s.id === chat.selectedMCP)?.name || "未选择"}`
                 : "工具关闭"}{" "}
-              · 对话暂存在本标签页，24 小时后失效
+              · 临时对话，刷新即清空
             </div>
           </div>
         </>
