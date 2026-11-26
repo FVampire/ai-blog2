@@ -117,7 +117,7 @@ export default function StoryPage() {
       </section>
 
       <section className={styles.nextTidesSection} id="next-tides">
-        <div className={styles.sectionMark}>11 / NEXT TIDES</div>
+        <div className={styles.sectionMark}>06 / NEXT TIDES</div>
         <div className={styles.nextTidesHeading}>
           <h2>灰烬医院只是第一次退潮。</h2>
           <p>以下章节的世界事实已经确定，画面还没做。列在这里，是因为它们决定了第一章为什么长成现在这样。</p>

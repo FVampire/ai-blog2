@@ -3,9 +3,9 @@ import Image from 'next/image';
 import styles from './forgetting-tide.module.css';
 
 const stages = [
-  ['1', 'STAGE 01 · 灯尾兔影'],
-  ['2', 'STAGE 02 · 引路灯尾'],
-  ['3', 'STAGE 03 · 万家灯火'],
+  ['1', 'STAGE 01 · 灰尾幼兔'],
+  ['2', 'STAGE 02 · 引灯野兔'],
+  ['3', 'STAGE 03 · 晨光长耳'],
 ] as const;
 
 export default function CompanionGrowth() {
@@ -18,7 +18,7 @@ export default function CompanionGrowth() {
           <p>残响不是怪物，是某个人被潮汐带走的那一部分，脱离主人之后长出的形状。你不能抓它，也不能召唤它。你只能先观察清楚它到底是谁的残响，把仍然指向它的碎片收齐，再让灯塔把那个核心稳定下来。</p>
           <p>所以三阶段成长不是稀有度提升。轮廓一直是同一个，变的是它和你之间累积了多少同行记忆，以及在最后它选择怎么解释自己。</p>
           <div className={styles.creatureTags}>
-            {['微光属性', '植忆', '实体召回', '主线生物', '三阶段成长'].map((tag) => <span key={tag}>{tag}</span>)}
+            {['微光属性', '兽裔', '实体召回', '主线生物', '三阶段成长'].map((tag) => <span key={tag}>{tag}</span>)}
           </div>
         </div>
         <div className={styles.evolution}>

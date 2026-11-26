@@ -77,6 +77,7 @@ export default function ForgettingTideHomePage() {
       <section className={styles.hero} id="hero">
         <Image src="/projects/forgetting-tide/hero.png" alt="寻潮者与三只残响生物走向记忆灯塔" fill priority sizes="100vw" />
         <div className={styles.heroShade} />
+        <span className={styles.pageHeroKicker}>KEY ART · 概念图</span>
         <div className={styles.heroTopline}>
           <div className={styles.breadcrumbs}>
             <Link href="/">首页</Link><i>/</i><Link href="/projects">项目</Link><i>/</i><span>遗忘潮汐</span>
@@ -96,9 +97,9 @@ export default function ForgettingTideHomePage() {
         </div>
         <div className={styles.heroMeta}>
           <div><span>PRODUCT</span><b>单机叙事构筑 Roguelite</b></div>
-          <div><span>ROLE</span><b>主创 / 企划 / 系统 / 音乐</b></div>
+          <div><span>ROLE</span><b>主创 / 企划 / 系统设计 / AI 协作开发</b></div>
           <div><span>PLATFORM</span><b>Windows PC · Godot 4</b></div>
-          <div><span>DELIVERABLE</span><b>完整产品方案与可玩版本</b></div>
+          <div><span>STATUS</span><b>开发中 · 首章可玩原型</b></div>
         </div>
       </section>
 
@@ -132,21 +133,22 @@ export default function ForgettingTideHomePage() {
       <section className={styles.chapterSpotlight} id="chapter">
         <div className={styles.chapterSpotlightArt}>
           <Image
-            src="/projects/forgetting-tide/screenshots/expedition.png"
-            alt="灰烬医院远征地图与证词路线"
+            src="/projects/forgetting-tide/ingame/battle-intent.webp"
+            alt="灰烬医院回合战斗 Godot 实机画面"
             fill
+            loading="eager"
             sizes="(max-width: 980px) 100vw, 58vw"
           />
-          <span>PLAYABLE CHAPTER 01</span>
+          <span>CHAPTER 01 · 实机 · 回合战斗</span>
         </div>
         <div className={styles.chapterSpotlightCopy}>
           <span>正在退潮的地点</span>
           <h2>灰烬医院</h2>
           <p className={styles.chapterClaim}>它救过人，囚禁过人，也把大人的恐惧养成了真的东西。</p>
-          <p>药房、档案室与地下病区只能先稳定一处。路线决定你先听见哪一种证词，也决定纸页母体会用哪一批删页迎接你。</p>
+          <p>挂钩仓库、编号监与蜡笔城堡三扇门共用一把钥匙，只能先稳定一处。路线决定你先听见哪一种证词，也决定首领战的阶段顺序。当前文字试玩版（纯文本界面，验证叙事与数值闭环）先开放「夜班岗」这条完整调查线。</p>
           <div className={styles.chapterNumbers}>
-            <div><strong>08</strong><span>关键事件</span></div>
-            <div><strong>03</strong><span>永久映照</span></div>
+            <div><strong>08</strong><span>章节设计节点</span></div>
+            <div><strong>01/03</strong><span>可玩映照</span></div>
             <div><strong>01</strong><span>多阶段首领</span></div>
           </div>
           <div className={styles.inlineCta}>
@@ -206,42 +208,44 @@ export default function ForgettingTideHomePage() {
 
       <section className={styles.productPreview} id="product">
         <div className={styles.productPreviewCopy}>
-          <span>FINAL PRODUCT VIEW</span>
-          <h2>不是概念板，<br />是已经落到界面里的世界。</h2>
+          <span>TARGET VISION · 目标画面</span>
+          <h2>先定下终点，<br />再在引擎里<br />逼近它。</h2>
           <p>营地把灯塔工程、同行生物、资源状态与远征入口收进同一个可观察空间。玩家恢复的不只是功能按钮，而是一座逐渐重新有人居住的社区。</p>
           <ul>
-            <li>完整营地枢纽与远征入口</li>
-            <li>生物图鉴、共享技能池与见证墙</li>
-            <li>12 首覆盖探索、战斗与映照的原创配乐</li>
+            <li>营地枢纽与远征入口已在 Godot 中可玩</li>
+            <li>生物图鉴、共享技能池与见证墙的目标界面</li>
+            <li>6 首已接入游戏的原创场景配乐（程序化编曲 · 采样渲染）</li>
           </ul>
           <div className={styles.inlineCta}>
-            <Link href={`${BASE_PATH}/play#product`}>查看最终系统界面</Link>
+            <Link href={`${BASE_PATH}/play#progress`}>对照目标画面与当前实机</Link>
           </div>
         </div>
         <div className={styles.productPreviewArt}>
           <Image
             src="/projects/forgetting-tide/vision/camp-final.png"
-            alt="遗忘潮汐最终营地枢纽界面"
+            alt="遗忘潮汐营地枢纽目标画面"
             fill
             sizes="(max-width: 980px) 100vw, 64vw"
           />
-          <span>潮灯之家 · 可启程</span>
+          <span>潮灯之家 · 目标画面</span>
         </div>
       </section>
 
       <section className={styles.homeFacts}>
         <div className={styles.factStrip}>
-          <div><strong>80</strong><span>只可召回生物 · 三阶段成长</span></div>
-          <div><strong>5</strong><span>种属性资源 · 全队行动语法</span></div>
-          <div><strong>15</strong><span>种永久现实 · 五座主遗迹</span></div>
-          <div><strong>12</strong><span>首原创配乐 · 全场景循环</span></div>
+          <div><strong>21</strong><span>只残响生物数据定义 · 三阶段进化 · 序章与首章可遇 11 只</span></div>
+          <div><strong>201</strong><span>条战斗技能数据 · 五属性行动语法</span></div>
+          <div><strong>3</strong><span>种映照规则已实装 · 自动化闭环验证 · 文字试玩版开放 1 条完整调查</span></div>
+          <div><strong>6</strong><span>首原创场景配乐 · 程序化编曲 · 已接入游戏</span></div>
         </div>
+        <p className={styles.factPlan}>以上为当前 Godot 原型中的实装与数据定义数量。<b>完整版规划</b>：80 只可召回生物 · 五座主遗迹 · 15 种永久现实。</p>
+        <p className={styles.creditNote}>制作说明：程序与配乐编曲在 AI 编程助手（Codex / Claude）协作下完成，作者负责企划、系统设计、需求拆解、验收与取舍；世界概念图、目标画面与角色立绘使用 AI 图像工具生成后筛选、修改；部分 3D 模型与贴图来自 Kenney、Quaternius、Poly Haven 等 CC0 资源，以及 Slavic World（CC BY 4.0）、Brol Game Studio（MIT），完整清单见项目 ART_CREDITS；配乐为程序化编曲，使用 Salamander Grand Piano 与 VSCO 2 CE 采样渲染。</p>
         <div className={styles.closingQuote}>
           <p>《遗忘潮汐》的设计命题</p>
           <strong>人们仍有能力共同决定，接下来要记住什么。</strong>
         </div>
         <div className={styles.inlineCta}>
-          <Link href={`${BASE_PATH}/play`}>查看系统设计与最终界面</Link>
+          <Link href={`${BASE_PATH}/play`}>查看系统设计与开发进展</Link>
         </div>
       </section>
     </main>

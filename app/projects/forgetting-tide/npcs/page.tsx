@@ -34,7 +34,7 @@ export default function NpcsPage() {
       <TideAnchors items={npcAnchors} />
 
       <section className={styles.pageHero}>
-        <Image src="/projects/forgetting-tide/hero.png" alt="寻潮者走向记忆灯塔" fill sizes="100vw" priority />
+        <Image src="/projects/forgetting-tide/concepts/three-truths.png" alt="灰烬医院三种现实并存的概念图" fill sizes="100vw" priority />
         <div className={styles.pageHeroShade} />
         <div className={styles.pageHeroCopy}>
           <span>03 / CHAMPIONS</span>
@@ -58,19 +58,20 @@ export default function NpcsPage() {
         <div className={styles.prototypeFeature}>
           <div className={styles.featureImage}>
             <Image src="/projects/forgetting-tide/concepts/paper-matron.png" alt="灰烬医院最终首领纸页母体" fill sizes="(max-width: 980px) 100vw, 72vw" />
-            <span className={styles.mediaBadge}>FINAL BOSS · CHAPTER 01</span>
+            <span className={styles.mediaBadge}>FINAL BOSS · CHAPTER 01 · 概念图</span>
           </div>
           <div className={styles.featureCopy}>
             <span>ASHEN HOSPITAL</span>
             <h3>纸页母体</h3>
+            <p className={styles.visionNote}>游戏内首领名：纸页总册</p>
             <p>制度放大的恐惧不会停在人心里。灰烬医院把每一次“不要让他出去”都写进病历，纸页记住了那句话的形状，然后自己站了起来。</p>
-            <p>她会重写敌人意图、封存玩家技能、召回被删掉的病历。玩家一路保留的证据，决定能削弱哪一个阶段。</p>
+            <p>设计目标：她会重写敌人意图、封存玩家技能、召回被删掉的病历，玩家一路保留的证据决定能削弱哪一个阶段。当前文字试玩版中的首领「纸页总册」已实现三阶段意图切换与锁定重击，下方三项为完整版的阶段设计。</p>
           </div>
         </div>
         <div className={`${styles.dualFeatures} ${styles.bossPhases}`}>
-          <article><span>PHASE 01 · REWRITE</span><h3>重写意图</h3><p>调换敌方行动的指向，让已经读懂的战斗重新变得不可靠。</p></article>
-          <article><span>PHASE 02 · SEAL</span><h3>封存技能</h3><p>把玩家依赖的行动写入封存目录，迫使队伍改用另一套资源语法。</p></article>
-          <article><span>PHASE 03 · RECALL</span><h3>召回删页</h3><p>让被医院删除的病历重新入场；保留下来的物证决定哪些删页无法响应。</p></article>
+          <article><span>PHASE 01 · REWRITE · 设计目标</span><h3>重写意图</h3><p>调换敌方行动的指向，让已经读懂的战斗重新变得不可靠。</p></article>
+          <article><span>PHASE 02 · SEAL · 设计目标</span><h3>封存技能</h3><p>把玩家依赖的行动写入封存目录，迫使队伍改用另一套资源语法。</p></article>
+          <article><span>PHASE 03 · RECALL · 设计目标</span><h3>召回删页</h3><p>让被医院删除的病历重新入场；保留下来的物证决定哪些删页无法响应。</p></article>
         </div>
         <div className={styles.inlineCta}>
           <Link href={`${BASE_PATH}/story`}>回到灰烬医院的故事</Link>

@@ -99,7 +99,7 @@ export default async function ProjectsPage() {
             <span>01</span><b>墨韵 Moyun</b><p>长篇 AI 工作台</p><p>产品 / 设计 / 智能系统</p><p>桌面产品案例</p><i>2026</i>
           </Link>
           <Link className={styles.projectIndex} href="/projects/forgetting-tide">
-            <span>02</span><b>遗忘潮汐</b><p>独立游戏设计</p><p>主创 / 企划 / 系统 / 音乐</p><p>完整产品案例</p><i>2026</i>
+            <span>02</span><b>遗忘潮汐</b><p>独立游戏设计</p><p>主创 / 企划 / 系统设计 / AI 协作开发</p><p>开发中 · 可玩原型</p><i>2026</i>
           </Link>
         </div>
 
@@ -148,7 +148,7 @@ export default async function ProjectsPage() {
                 priority
                 sizes="(max-width: 900px) 100vw, 62vw"
               />
-              <span className={styles.status}>COMPLETE PRODUCT CASE</span>
+              <span className={styles.status}>IN DEVELOPMENT · GODOT 4</span>
               <span className={styles.index}>02 / {String(total).padStart(2, '0')}</span>
             </div>
             <div className={styles.cardInfo}>
@@ -157,10 +157,10 @@ export default async function ProjectsPage() {
                 <h3>遗忘潮汐 <i>The Forgetting Tide</i></h3>
               </div>
               <p className={styles.summary}>
-                一款关于记忆、见证与现实选择的叙事构筑游戏。完整展示世界设定、角色档案、玩法循环、最终界面、场景美术与原创配乐。
+                一款关于记忆、见证与现实选择的叙事构筑游戏。展示世界设定、角色档案、玩法循环、目标界面与 Godot 实机进展、原创配乐。
               </p>
               <ul className={styles.deliverables}>
-                <li>世界与角色设定</li><li>游戏与战斗企划</li><li>最终产品界面</li><li>原创配乐与场景美术</li>
+                <li>世界与角色设定</li><li>游戏与战斗企划</li><li>目标界面与实机</li><li>原创配乐与场景美术</li>
               </ul>
               <span className={styles.caseLink}>查看完整案例 <i aria-hidden="true">↗</i></span>
             </div>
