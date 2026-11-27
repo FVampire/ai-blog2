@@ -15,7 +15,7 @@ const MEDIA = projectMedia(BASE);
 const SITE_NAME = '五月的火';
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || process.env.SITE_URL || 'http://localhost:3000').replace(/\/$/, '');
 const PAGE_TITLE = '墨韵 Moyun · 长篇 AI 创作工作台 - 五月的火';
-const PAGE_DESCRIPTION = '为长篇小说而生的桌面创作系统：全书级上下文、多模型竞选、流式正文、审稿修订与故事记忆同步，让五十万字始终属于同一个世界。';
+const PAGE_DESCRIPTION = '墨韵是一款长篇小说创作工作台原型。以《全宗门只有我认真修仙》第 112 章为例，查看章节细纲、三个候选开头，以及定稿后的人物和伏笔记录。';
 const PAGE_IMAGE = `${BASE}/cover.webp`;
 
 export const metadata: Metadata = {
@@ -30,20 +30,11 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: PAGE_TITLE, description: PAGE_DESCRIPTION, images: [PAGE_IMAGE] },
 };
 
-const facts = [
-  ['111', '章节'],
-  ['51 万', '正文字数'],
-  ['534', '伏笔档案'],
-  ['2,737', 'Canon 事件'],
-  ['1,053', '故事实体'],
-  ['98', '次工作流运行'],
-];
-
 const pillars = [
-  ['全书级上下文', '每一章动笔前，从五十万字里检索真正相关的人物、伏笔与前情，在 token 预算内装配成本章上下文。'],
-  ['多模型竞选', '同一份上下文交给多个模型并行起笔，按连贯性、人物一致性、伏笔呼应与文风评审，择优续写。'],
-  ['故事记忆', '定稿后抽取人物位置、关系与物品变化，逐条确认写回 Canon，世界始终停在正确的此刻。'],
-  ['伏笔生命周期', '埋设、推进、回收三栏追踪 534 条伏笔，回收率与悬置时间一目了然。'],
+  ['章节上下文', '起草前先看上一章的结尾、出场人物的近况，以及本章要接上的伏笔。'],
+  ['多模型竞选', '几个模型按同一份细纲各写一个开头。把候选稿并排读，可以看到同一个情节有哪几种写法。'],
+  ['人物状态', '定稿后核对人物去了哪里、手里还留着什么。确认过的变化按章节记入档案。'],
+  ['伏笔进度', '一条线索可以跨好几章。看板分别列出刚埋下、已有进展和已经回收的伏笔。'],
 ];
 
 
@@ -59,21 +50,18 @@ export default function MoyunPage() {
             <span>LONGFORM AI STUDIO · 2026</span>
           </div>
           <div className={s.heroCopy}>
-            <p className={s.eyebrow}>AI NOVEL WORKBENCH · DESKTOP PRODUCT</p>
+            <p className={s.eyebrow}>交互原型</p>
             <h1><span>墨韵</span><i>Moyun</i></h1>
-            <h2>让一部长篇，<br />始终记得自己。</h2>
-            <p>为长篇小说而生的 AI 创作工作台。写出一段文字并不难，难的是让五十万字始终属于同一个世界。</p>
+            <h2>长篇小说创作工作台</h2>
+            <p>《全宗门只有我认真修仙》第 111 章，李稳送还了一只空桶。下一章从一张没有署名的欠条写起。</p>
           </div>
           <FlowFilm />
-          <dl className={s.facts}>
-            {facts.map(([value, label]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
-          </dl>
         </section>
 
         <section className={s.pillars}>
           <div className={s.heading}>
             <span>01 · WHY MOYUN</span>
-            <h2>故事不是一次生成的输入，<br />而是一套持续演进的状态。</h2>
+            <h2>写下一章，要接住哪些前情？</h2>
           </div>
           <div className={s.pillarGrid}>
             {pillars.map(([title, copy], i) => <article key={title}><span>0{i + 1}</span><h3>{title}</h3><p>{copy}</p></article>)}
@@ -82,28 +70,27 @@ export default function MoyunPage() {
 
         <section className={s.flow}>
           <div className={s.heading}>
-            <span>02 · ONE CHAPTER, SIX STEPS</span>
-            <h2>从章节目标，到世界记住这一章。</h2>
-            <p>以第 112 章《此桶概不赊账》为例：上下文装配、章节规划、多模型竞选、正文、审稿修订、记忆同步，一气呵成。</p>
+            <span>02 · ONE CHAPTER</span>
+            <h2>第 112 章《此桶概不赊账》</h2>
           </div>
           <ClipStrip />
           <div className={s.compete}>
             <div className={s.competeCopy}>
-              <h3>让好开头，自己胜出。</h3>
-              <p>同一份上下文交给三个模型。它们首字时间、速度和写出的长度都不同；先写完的等待其他候选，全部完成后才进入评审。</p>
+              <h3>同一只空桶，三种开头</h3>
+              <p>松风写李稳拿竹尺压住欠条，照夜写他翻过欠条记账，听澜则从桶里的竹露声写起。</p>
             </div>
             <ol className={s.competeSteps}>
               {([
-                ['stream', '各自起笔', '首字 0.6s / 1.4s / 2.3s，速度约 38 / 24 / 31 字每秒，长度 307 / 322 / 334 字。'],
-                ['wait', '等待全部完成', '先完成的候选进入等待，其余继续写到自然收尾。'],
-                ['review', '逐项评审', '连贯性、人物一致性、伏笔呼应、文风四项打分，评语引用原文。'],
-                ['winner', '胜出并接续', '照夜以 97.3 胜出；落选稿可展开全文，留作素材。'],
+                ['stream', '各自起笔', '三份稿子并排展开，每栏都能看到已经写出的文字和字数。'],
+                ['wait', '等待收笔', '松风最先写完。等另外两稿都收笔，再一起评审。'],
+                ['review', '对照原文评分', '逐项看连贯性、人物一致性、伏笔呼应和文风。'],
+                ['winner', '接着照夜的开头写', '照夜让李稳在欠条背面写下“利息请找下雨的人”。评语点出，这句玩笑也保留了他随手记账的习惯。其余两稿仍可展开阅读全文。'],
               ] as const).map(([key, title, copy], i) => {
                 const shot = FLOW_SHOTS[key];
                 return (
                   <li key={key}>
                     <div><span>0{i + 1}</span><b>{title}</b><p>{copy}</p></div>
-                    <figure><Image unoptimized src={`${MEDIA}/shots-r6/${shot.shot}.webp`} alt={`多模型竞选：${title}`} width={shot.w} height={shot.h} sizes="(max-width: 900px) 100vw, 860px" /></figure>
+                    {key === 'stream' || key === 'review' ? <figure><Image unoptimized src={`${MEDIA}/shots-r6/${shot.shot}.webp`} alt={`多模型竞选：${title}`} width={shot.w} height={shot.h} sizes="(max-width: 900px) 100vw, 860px" /></figure> : null}
                   </li>
                 );
               })}
@@ -115,8 +102,7 @@ export default function MoyunPage() {
         <section className={s.gallery}>
           <div className={s.heading}>
             <span>03 · THE STUDIO</span>
-            <h2>一整套长篇写作的工作台。</h2>
-            <p>按功能分组浏览；每张图都可以点开看高清原图。</p>
+            <h2>工作台界面</h2>
           </div>
           <FeatureGallery />
         </section>
@@ -124,21 +110,13 @@ export default function MoyunPage() {
         <section className={s.delivery}>
           <div className={s.heading}>
             <span>04 · TRY IT</span>
-            <h2>亲手写下第 112 章。</h2>
-            <p>下面就是工作台本身：可以播放、暂停、倍速，也可以跳到任意一步，看上下文、竞选与记忆同步如何衔接。</p>
+            <h2>回放第 112 章的写作过程</h2>
           </div>
           <StudioEmbed />
         </section>
 
-        <section className={s.closing}>
-          <span>MOYUN · LONGFORM AI STUDIO</span>
-          <p>从第一句话，到最后一个伏笔回响。</p>
-          <h2>墨韵陪伴的不是一次生成，<br />而是一整个故事成为它自己的过程。</h2>
-        </section>
-
         <div className={s.backLink}>
           <Link href="/projects">← 返回项目归档</Link>
-          <span>交互原型 · 示例数据 · 统计数字来自作者真实写作项目</span>
         </div>
       </main>
       <Footer />

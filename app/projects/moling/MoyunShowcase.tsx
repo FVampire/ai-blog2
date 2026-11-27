@@ -12,13 +12,13 @@ const BASE = '/projects/moling';
 const MEDIA = projectMedia(BASE);
 
 const CLIPS = [
-  { id: 'onboarding', title: '新建作品', copy: '聊几轮、点几个选项，作品蓝图逐步成形，生成可编辑的定盘提案。' },
+  { id: 'onboarding', title: '新建作品', copy: '为《明日邮局》选定基调、主角和冲突，再修改三卷大纲。' },
   { id: 'outline', title: '章节规划', copy: '读约束、定人物、排节拍、安排伏笔、一致性预检，再确认细纲。' },
-  { id: 'competition', title: '多模型竞选', copy: '三个模型各自起笔，速度、长度各不相同；全部写完后逐项评审，胜出者接续全章。' },
+  { id: 'competition', title: '多模型竞选', copy: '并排读三个候选开头，再看每份稿子的评语。' },
   { id: 'writing', title: '正文生成', copy: '胜出稿流式写入编辑器，侧栏实时标出引用到的人物与伏笔。' },
   { id: 'memory', title: '记忆同步', copy: '生成本章摘要，逐条确认人物、关系与物品的状态变更，伏笔进度随之推进。' },
   { id: 'snapshots', title: '角色回溯', copy: '沿 111 章时间轴拖动，任选两章对比角色状态的变化与来源。' },
-  { id: 'inspiration', title: '灵感速记', copy: '写作或阅读时按下快捷键，速记窗随时弹出，记完回到便签板。' },
+  { id: 'inspiration', title: '灵感速记', copy: '在速记窗里记下一条线索，再回到便签板查看。' },
 ] as const;
 
 export function FlowFilm() {
@@ -160,17 +160,17 @@ export function StudioEmbed() {
   return (
     <div className={s.embed}>
       <div className={s.embedBar}>
-        <span><i aria-hidden="true" />交付成果 · 可交互工作台</span>
+        <span>墨韵工作台</span>
         <a href={`${BASE}/app/index.html`} target="_blank" rel="noreferrer">全屏打开 ↗</a>
       </div>
       <div className={s.embedStage}>
         {started ? (
-          <iframe src={`${BASE}/app/index.html?embed=1`} title="墨韵长篇创作工作台" loading="lazy" />
+          <iframe src={`${BASE}/app/index.html?embed=1&step=1`} title="墨韵第 112 章交互演示" loading="lazy" />
         ) : (
           <>
-            <Image unoptimized src={`${MEDIA}/video/moyun-flow-poster.webp`} alt="墨韵章节工作台" fill sizes="(max-width: 900px) 100vw, 1300px" />
+            <Image unoptimized src={`${MEDIA}/shots-r6/memory.webp`} alt="第 112 章的记忆同步面板" fill sizes="(max-width: 900px) 100vw, 1300px" />
             <div className={s.embedStart}>
-              <button type="button" onClick={() => setStarted(true)}>亲手写第 112 章 <b aria-hidden="true">↗</b></button>
+              <button type="button" onClick={() => setStarted(true)}>打开章节回放</button>
               <small>可暂停、倍速、跳到任意步骤</small>
             </div>
           </>

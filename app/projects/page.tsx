@@ -96,7 +96,7 @@ export default async function ProjectsPage() {
 
         <div className={styles.projectIndexList} aria-label="项目索引">
           <Link className={styles.projectIndex} href="/projects/moling">
-            <span>01</span><b>墨韵 Moyun</b><p>长篇 AI 工作台</p><p>产品 / 设计 / 智能系统</p><p>桌面产品案例</p><i>2026</i>
+            <span>01</span><b>墨韵 Moyun</b><p>长篇 AI 工作台</p><p>产品 / 设计 / 智能系统</p><p>交互原型</p><i>2026</i>
           </Link>
           <Link className={styles.projectIndex} href="/projects/forgetting-tide">
             <span>02</span><b>遗忘潮汐</b><p>独立游戏设计</p><p>主创 / 企划 / 系统设计 / AI 协作开发</p><p>开发中 · 可玩原型</p><i>2026</i>
@@ -112,7 +112,7 @@ export default async function ProjectsPage() {
             <div className={styles.cover}>
               <Image
                 src="/projects/moling/cover.webp"
-                alt="墨灵真实三章创作流程，包含章节编辑、大纲工作台与任务中心"
+                alt="墨韵封面：水墨人物立绘与多模型竞选"
                 fill
                 priority
                 sizes="(max-width: 900px) 100vw, 62vw"
@@ -122,10 +122,10 @@ export default async function ProjectsPage() {
             </div>
             <div className={styles.cardInfo}>
               <div>
-                <p className={styles.cardKicker}>DESKTOP PRODUCT · AI SYSTEM · 2026</p>
-                <h3>墨灵 <i>Moling</i></h3>
+                <p className={styles.cardKicker}>LONGFORM AI STUDIO · 2026</p>
+                <h3>墨韵 <i>Moyun</i></h3>
               </div>
-              <p className={styles.summary}>集故事规划、章节创作、长篇记忆与智能审稿于一体的桌面小说创作系统。</p>
+              <p className={styles.summary}>以《全宗门只有我认真修仙》为例，回放一章小说从细纲、开头选稿到定稿的过程。</p>
               <ul className={styles.deliverables}>
                 <li>故事规划</li><li>智能创作</li><li>角色与 Canon</li><li>审稿修订</li><li>本地数据</li>
               </ul>

@@ -39,7 +39,7 @@ const FEATURED = [
     name: "墨韵 Moyun",
     kind: "workbench",
     year: "2026",
-    description: "全书级上下文、多模型竞选与故事记忆，让一部长篇始终记得自己。",
+    description: "以《全宗门只有我认真修仙》为例，回放一章小说从细纲、开头选稿到定稿的过程。",
     image: "/projects/moling/cover.webp",
     tags: ["多模型竞选", "故事记忆", "51 万字"],
   },
