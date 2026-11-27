@@ -1,0 +1,4128 @@
+{
+ "revisions": [
+  {
+   "id": "q0",
+   "title": "首版",
+   "note": "按参考图与最新制版规则首次出图：37 片；左胸横嵌条暂未实现，原设计保留。",
+   "stats": {
+    "pieces": 37,
+    "cutPieces": 42,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 8,
+     "shell": 16
+    },
+    "notches": 292,
+    "quilting": 71,
+    "area": 629.1
+   },
+   "metrics": {
+    "chestWidth": 222.6,
+    "backWidth": 223.5,
+    "armholeWidth": 193.3,
+    "armholeRatio": 0.151,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 780.0,
+    "sleeve_length": 555.0,
+    "biceps": 492.9,
+    "chest": 1278.8,
+    "waist": 1238.8,
+    "hem": 1218.8,
+    "collar": 460.0
+   },
+   "techpack": {
+    "ops": 111,
+    "fill": 136.103
+   }
+  },
+  {
+   "id": "q1",
+   "title": "左胸拉链袋",
+   "note": "左胸横嵌条做成横向拉链胸袋，与两侧竖向插袋并存。",
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 635.7
+   },
+   "metrics": {
+    "chestWidth": 222.6,
+    "backWidth": 223.5,
+    "armholeWidth": 193.3,
+    "armholeRatio": 0.151,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 780.0,
+    "sleeve_length": 555.0,
+    "biceps": 492.9,
+    "chest": 1278.8,
+    "waist": 1238.8,
+    "hem": 1218.8,
+    "collar": 460.0
+   },
+   "diff": [
+    {
+     "id": "custom-facing-right-facing",
+     "name": "前挂面 right · Curved front facing",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 440.5
+      },
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 40.0
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 238.1
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 493.6
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-left-facing",
+     "name": "前挂面 left · Curved front facing",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 440.5
+      },
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 40.0
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 235.3
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 496.5
+      }
+     ]
+    },
+    {
+     "id": "outer-chest-pocket-slot",
+     "name": "胸拉链袋开槽布·left",
+     "kind": "added"
+    },
+    {
+     "id": "outer-chest-pocket-facing",
+     "name": "胸袋贴·left",
+     "kind": "added"
+    },
+    {
+     "id": "outer-chest-pocket-bag",
+     "name": "胸袋布（连折）·left",
+     "kind": "added"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 136.103
+   }
+  },
+  {
+   "id": "q2",
+   "title": "立领两端起翘",
+   "note": "拉链立领装领口两端比后中高 22 mm，上口随之收量。",
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 635.7
+   },
+   "metrics": {
+    "chestWidth": 222.6,
+    "backWidth": 223.5,
+    "armholeWidth": 193.3,
+    "armholeRatio": 0.151,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 780.0,
+    "sleeve_length": 555.0,
+    "biceps": 492.9,
+    "chest": 1278.8,
+    "waist": 1238.8,
+    "hem": 1218.8,
+    "collar": 460.0
+   },
+   "diff": [
+    {
+     "id": "custom-facing-right-facing",
+     "name": "前挂面 right · Curved front facing",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 440.5
+      },
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 40.0
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 238.1
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 493.6
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-left-facing",
+     "name": "前挂面 left · Curved front facing",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 440.5
+      },
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 40.0
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 235.3
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 496.5
+      }
+     ]
+    },
+    {
+     "id": "outer-stand",
+     "name": "拉链立领面/里",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "bottom",
+       "sem": "component_return",
+       "from": 454.0,
+       "to": 439.6
+      }
+     ]
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 136.103
+   }
+  },
+  {
+   "id": "q3",
+   "title": "衣长加长 3 cm",
+   "note": "后中长 780 → 810 mm，里布、内胆、贴边随衣身联动。",
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 652.5
+   },
+   "metrics": {
+    "chestWidth": 222.6,
+    "backWidth": 223.5,
+    "armholeWidth": 193.3,
+    "armholeRatio": 0.151,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 810.0,
+    "sleeve_length": 555.0,
+    "biceps": 492.9,
+    "chest": 1278.8,
+    "waist": 1238.8,
+    "hem": 1218.8,
+    "collar": 460.0
+   },
+   "diff": [
+    {
+     "id": "shirt-front-right",
+     "name": "右前",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "fside.1",
+       "sem": "side_front",
+       "from": 293.3,
+       "to": 323.3
+      },
+      {
+       "edge": "down.zip.lower.0",
+       "sem": "placket_outer",
+       "from": 485.5,
+       "to": 515.5
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-left",
+     "name": "左前",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "down.zip.lower.0.mirror",
+       "sem": "placket_outer",
+       "from": 485.5,
+       "to": 515.5
+      },
+      {
+       "edge": "fside.1.mirror",
+       "sem": "side_front",
+       "from": 293.3,
+       "to": 323.3
+      }
+     ]
+    },
+    {
+     "id": "shirt-back",
+     "name": "后面",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "bside.1",
+       "sem": "side_back",
+       "from": 293.3,
+       "to": 323.3
+      },
+      {
+       "edge": "bside.1.mirror",
+       "sem": "side_back",
+       "from": 293.3,
+       "to": 323.3
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-right-facing",
+     "name": "前挂面 right · Curved front facing",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 470.5
+      },
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 40.0
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 238.1
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 523.6
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-left-facing",
+     "name": "前挂面 left · Curved front facing",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 470.5
+      },
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 60.0,
+       "to": 40.0
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 235.3
+      },
+      {
+       "edge": "0",
+       "sem": "hem",
+       "from": 60.0,
+       "to": 526.5
+      }
+     ]
+    },
+    {
+     "id": "outer-guard",
+     "name": "暗襟面（破开）",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "outer",
+       "sem": "guard_outer",
+       "from": 735.6,
+       "to": 765.6
+      },
+      {
+       "edge": "left",
+       "sem": "component_end",
+       "from": 760.2,
+       "to": 790.2
+      }
+     ]
+    },
+    {
+     "id": "outer-guard-batting",
+     "name": "暗襟针棉",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "outer",
+       "sem": "guard_outer",
+       "from": 735.6,
+       "to": 765.6
+      },
+      {
+       "edge": "left",
+       "sem": "component_end",
+       "from": 760.2,
+       "to": 790.2
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-right-lining",
+     "name": "前里（接挂面）·right",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "body-4",
+       "sem": "side_front",
+       "from": 233.2,
+       "to": 263.2
+      },
+      {
+       "edge": "facing-low",
+       "sem": "lining_facing",
+       "from": 493.6,
+       "to": 523.6
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-left-lining",
+     "name": "前里（接挂面）·left",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "facing-low",
+       "sem": "lining_facing",
+       "from": 496.5,
+       "to": 526.5
+      },
+      {
+       "edge": "body-4",
+       "sem": "side_front",
+       "from": 233.2,
+       "to": 263.2
+      }
+     ]
+    },
+    {
+     "id": "shirt-back-lining",
+     "name": "后里（下摆退量）",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "panel-5",
+       "sem": "side_back",
+       "from": 233.2,
+       "to": 263.2
+      },
+      {
+       "edge": "panel-8",
+       "sem": "side_back",
+       "from": 233.2,
+       "to": 263.2
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-right-facing-interfacing",
+     "name": "挂面粘衬",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 444.9,
+       "to": 475.2
+      },
+      {
+       "edge": "6",
+       "sem": "hem",
+       "from": 498.5,
+       "to": 528.8
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-left-facing-interfacing",
+     "name": "挂面粘衬",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 444.9,
+       "to": 475.2
+      },
+      {
+       "edge": "6",
+       "sem": "hem",
+       "from": 501.5,
+       "to": 531.8
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-right-facing-net-template",
+     "name": "挂面净样",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 440.5,
+       "to": 470.5
+      },
+      {
+       "edge": "6",
+       "sem": "hem",
+       "from": 493.6,
+       "to": 523.6
+      }
+     ]
+    },
+    {
+     "id": "custom-facing-left-facing-net-template",
+     "name": "挂面净样",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "0",
+       "sem": "seam",
+       "from": 440.5,
+       "to": 470.5
+      },
+      {
+       "edge": "6",
+       "sem": "hem",
+       "from": 496.5,
+       "to": 526.5
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-right-down-1",
+     "name": "内胆1 · 右前",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "6",
+       "sem": "side_front",
+       "from": 307.9,
+       "to": 339.4
+      },
+      {
+       "edge": "9",
+       "sem": "placket_outer",
+       "from": 509.8,
+       "to": 541.3
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-right-down-2",
+     "name": "内胆2 · 右前",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "6",
+       "sem": "side_front",
+       "from": 307.9,
+       "to": 339.4
+      },
+      {
+       "edge": "9",
+       "sem": "placket_outer",
+       "from": 509.8,
+       "to": 541.3
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-left-down-1",
+     "name": "内胆1 · 左前",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "1",
+       "sem": "placket_outer",
+       "from": 509.8,
+       "to": 541.3
+      },
+      {
+       "edge": "4",
+       "sem": "side_front",
+       "from": 307.9,
+       "to": 339.4
+      }
+     ]
+    },
+    {
+     "id": "shirt-front-left-down-2",
+     "name": "内胆2 · 左前",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "1",
+       "sem": "placket_outer",
+       "from": 509.8,
+       "to": 541.3
+      },
+      {
+       "edge": "4",
+       "sem": "side_front",
+       "from": 307.9,
+       "to": 339.4
+      }
+     ]
+    },
+    {
+     "id": "shirt-back-down-1",
+     "name": "内胆1 · 后面",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "5",
+       "sem": "side_back",
+       "from": 307.9,
+       "to": 339.4
+      },
+      {
+       "edge": "8",
+       "sem": "side_back",
+       "from": 307.9,
+       "to": 339.4
+      }
+     ]
+    },
+    {
+     "id": "shirt-back-down-2",
+     "name": "内胆2 · 后面",
+     "kind": "changed",
+     "edges": [
+      {
+       "edge": "5",
+       "sem": "side_back",
+       "from": 307.9,
+       "to": 339.4
+      },
+      {
+       "edge": "8",
+       "sem": "side_back",
+       "from": 307.9,
+       "to": 339.4
+      }
+     ]
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 140.093
+   }
+  }
+ ],
+ "variants": [
+  {
+   "id": "measured-slim",
+   "model": "measured",
+   "ease": "slim",
+   "chestEase": 280,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 620.2
+   },
+   "metrics": {
+    "chestWidth": 220.3,
+    "backWidth": 222.3,
+    "armholeWidth": 167.4,
+    "armholeRatio": 0.137,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 780.0,
+    "sleeve_length": 555.0,
+    "biceps": 476.9,
+    "chest": 1220.0,
+    "waist": 1180.0,
+    "hem": 1160.0,
+    "collar": 460.0
+   },
+   "body": {
+    "acrossBack": 400.0,
+    "acrossFront": 365.0,
+    "biceps": 295.0,
+    "bustSpan": 180.0,
+    "chest": 940.0,
+    "height": 1700.0,
+    "highBust": 840.0,
+    "hips": 960.0,
+    "hpsToBust": 260.0,
+    "hpsToWaistBack": 420.0,
+    "hpsToWaistFront": 440.0,
+    "neck": 380.0,
+    "shoulderToShoulder": 445.0,
+    "shoulderToWrist": 555.0,
+    "waist": 830.0,
+    "waistToHips": 200.0,
+    "wrist": 160.0
+   },
+   "warnings": [
+    "保留目标 462.3 mm（控制比率 0.216579）；常规目标参考 [380, 456] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 132.448
+   }
+  },
+  {
+   "id": "measured-regular",
+   "model": "measured",
+   "ease": "regular",
+   "chestEase": 339,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 635.7
+   },
+   "metrics": {
+    "chestWidth": 222.6,
+    "backWidth": 223.5,
+    "armholeWidth": 193.3,
+    "armholeRatio": 0.151,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 780.0,
+    "sleeve_length": 555.0,
+    "biceps": 492.9,
+    "chest": 1278.8,
+    "waist": 1238.8,
+    "hem": 1218.8,
+    "collar": 460.0
+   },
+   "body": {
+    "acrossBack": 400.0,
+    "acrossFront": 365.0,
+    "biceps": 295.0,
+    "bustSpan": 180.0,
+    "chest": 940.0,
+    "height": 1700.0,
+    "highBust": 840.0,
+    "hips": 960.0,
+    "hpsToBust": 260.0,
+    "hpsToWaistBack": 420.0,
+    "hpsToWaistFront": 440.0,
+    "neck": 380.0,
+    "shoulderToShoulder": 445.0,
+    "shoulderToWrist": 555.0,
+    "waist": 830.0,
+    "waistToHips": 200.0,
+    "wrist": 160.0
+   },
+   "warnings": [
+    "保留目标 462.3 mm（控制比率 0.216579）；常规目标参考 [380, 456] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 136.103
+   }
+  },
+  {
+   "id": "measured-relaxed",
+   "model": "measured",
+   "ease": "relaxed",
+   "chestEase": 420,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 665.2
+   },
+   "metrics": {
+    "chestWidth": 231.8,
+    "backWidth": 230.6,
+    "armholeWidth": 217.6,
+    "armholeRatio": 0.16,
+    "capEase_front": 0.3,
+    "capEase_back": 0.7
+   },
+   "pom": {
+    "back_length": 780.0,
+    "sleeve_length": 555.0,
+    "biceps": 532.9,
+    "chest": 1360.0,
+    "waist": 1320.0,
+    "hem": 1300.0,
+    "collar": 460.0
+   },
+   "body": {
+    "acrossBack": 400.0,
+    "acrossFront": 365.0,
+    "biceps": 295.0,
+    "bustSpan": 180.0,
+    "chest": 940.0,
+    "height": 1700.0,
+    "highBust": 840.0,
+    "hips": 960.0,
+    "hpsToBust": 260.0,
+    "hpsToWaistBack": 420.0,
+    "hpsToWaistFront": 440.0,
+    "neck": 380.0,
+    "shoulderToShoulder": 445.0,
+    "shoulderToWrist": 555.0,
+    "waist": 830.0,
+    "waistToHips": 200.0,
+    "wrist": 160.0
+   },
+   "warnings": [
+    "保留目标 462.3 mm（控制比率 0.216579）；常规目标参考 [380, 456] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 143.32
+   }
+  },
+  {
+   "id": "gb-s-slim",
+   "model": "gb-s",
+   "ease": "slim",
+   "chestEase": 280,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 575.0
+   },
+   "metrics": {
+    "chestWidth": 209.6,
+    "backWidth": 211.8,
+    "armholeWidth": 138.6,
+    "armholeRatio": 0.124,
+    "capEase_front": 0.2,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 769.0,
+    "sleeve_length": 540.0,
+    "biceps": 436.9,
+    "chest": 1120.0,
+    "waist": 1080.0,
+    "hem": 1060.0,
+    "collar": 438.0
+   },
+   "body": {
+    "biceps": 280.0,
+    "bustSpan": 170.0,
+    "chest": 840,
+    "height": 1650,
+    "highBust": 800.0,
+    "hips": 868.0,
+    "hpsToBust": 255.0,
+    "hpsToWaistBack": 412.0,
+    "hpsToWaistFront": 432.0,
+    "neck": 358.0,
+    "shoulderToShoulder": 424.0,
+    "shoulderToWrist": 540.0,
+    "waist": 700.0,
+    "waistToHips": 197.0,
+    "wrist": 155.0
+   },
+   "warnings": [
+    "保留目标 440.2 mm（控制比率 0.229609）；常规目标参考 [358, 429.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 121.474
+   }
+  },
+  {
+   "id": "gb-s-regular",
+   "model": "gb-s",
+   "ease": "regular",
+   "chestEase": 339,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 589.7
+   },
+   "metrics": {
+    "chestWidth": 210.5,
+    "backWidth": 212.9,
+    "armholeWidth": 166.0,
+    "armholeRatio": 0.141,
+    "capEase_front": 0.2,
+    "capEase_back": 0.5
+   },
+   "pom": {
+    "back_length": 769.0,
+    "sleeve_length": 540.0,
+    "biceps": 452.9,
+    "chest": 1178.8,
+    "waist": 1138.8,
+    "hem": 1118.8,
+    "collar": 438.0
+   },
+   "body": {
+    "biceps": 280.0,
+    "bustSpan": 170.0,
+    "chest": 840,
+    "height": 1650,
+    "highBust": 800.0,
+    "hips": 868.0,
+    "hpsToBust": 255.0,
+    "hpsToWaistBack": 412.0,
+    "hpsToWaistFront": 432.0,
+    "neck": 358.0,
+    "shoulderToShoulder": 424.0,
+    "shoulderToWrist": 540.0,
+    "waist": 700.0,
+    "waistToHips": 197.0,
+    "wrist": 155.0
+   },
+   "warnings": [
+    "保留目标 440.2 mm（控制比率 0.229609）；常规目标参考 [358, 429.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 125.088
+   }
+  },
+  {
+   "id": "gb-s-relaxed",
+   "model": "gb-s",
+   "ease": "relaxed",
+   "chestEase": 420,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 616.0
+   },
+   "metrics": {
+    "chestWidth": 213.8,
+    "backWidth": 214.6,
+    "armholeWidth": 201.6,
+    "armholeRatio": 0.16,
+    "capEase_front": 0.3,
+    "capEase_back": 0.7
+   },
+   "pom": {
+    "back_length": 769.0,
+    "sleeve_length": 540.0,
+    "biceps": 492.9,
+    "chest": 1260.0,
+    "waist": 1220.0,
+    "hem": 1200.0,
+    "collar": 438.0
+   },
+   "body": {
+    "biceps": 280.0,
+    "bustSpan": 170.0,
+    "chest": 840,
+    "height": 1650,
+    "highBust": 800.0,
+    "hips": 868.0,
+    "hpsToBust": 255.0,
+    "hpsToWaistBack": 412.0,
+    "hpsToWaistFront": 432.0,
+    "neck": 358.0,
+    "shoulderToShoulder": 424.0,
+    "shoulderToWrist": 540.0,
+    "waist": 700.0,
+    "waistToHips": 197.0,
+    "wrist": 155.0
+   },
+   "warnings": [
+    "保留目标 440.2 mm（控制比率 0.229609）；常规目标参考 [358, 429.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 131.479
+   }
+  },
+  {
+   "id": "gb-l-slim",
+   "model": "gb-l",
+   "ease": "slim",
+   "chestEase": 280,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 626.0
+   },
+   "metrics": {
+    "chestWidth": 221.5,
+    "backWidth": 223.5,
+    "armholeWidth": 155.0,
+    "armholeRatio": 0.129,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 791.0,
+    "sleeve_length": 570.0,
+    "biceps": 468.9,
+    "chest": 1200.0,
+    "waist": 1160.0,
+    "hem": 1140.0,
+    "collar": 458.0
+   },
+   "body": {
+    "biceps": 320.0,
+    "bustSpan": 190.0,
+    "chest": 920,
+    "height": 1750,
+    "highBust": 880.0,
+    "hips": 932.0,
+    "hpsToBust": 265.0,
+    "hpsToWaistBack": 428.0,
+    "hpsToWaistFront": 448.0,
+    "neck": 378.0,
+    "shoulderToShoulder": 448.0,
+    "shoulderToWrist": 570.0,
+    "waist": 780.0,
+    "waistToHips": 203.0,
+    "wrist": 165.0
+   },
+   "warnings": [
+    "保留目标 460.3 mm（控制比率 0.217725）；常规目标参考 [378, 453.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 133.88
+   }
+  },
+  {
+   "id": "gb-l-regular",
+   "model": "gb-l",
+   "ease": "regular",
+   "chestEase": 339,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 641.7
+   },
+   "metrics": {
+    "chestWidth": 223.1,
+    "backWidth": 224.7,
+    "armholeWidth": 181.6,
+    "armholeRatio": 0.144,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 791.0,
+    "sleeve_length": 570.0,
+    "biceps": 484.9,
+    "chest": 1258.8,
+    "waist": 1218.8,
+    "hem": 1198.8,
+    "collar": 458.0
+   },
+   "body": {
+    "biceps": 320.0,
+    "bustSpan": 190.0,
+    "chest": 920,
+    "height": 1750,
+    "highBust": 880.0,
+    "hips": 932.0,
+    "hpsToBust": 265.0,
+    "hpsToWaistBack": 428.0,
+    "hpsToWaistFront": 448.0,
+    "neck": 378.0,
+    "shoulderToShoulder": 448.0,
+    "shoulderToWrist": 570.0,
+    "waist": 780.0,
+    "waistToHips": 203.0,
+    "wrist": 165.0
+   },
+   "warnings": [
+    "保留目标 460.3 mm（控制比率 0.217725）；常规目标参考 [378, 453.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 137.652
+   }
+  },
+  {
+   "id": "gb-l-relaxed",
+   "model": "gb-l",
+   "ease": "relaxed",
+   "chestEase": 420,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 670.0
+   },
+   "metrics": {
+    "chestWidth": 227.7,
+    "backWidth": 227.9,
+    "armholeWidth": 214.4,
+    "armholeRatio": 0.16,
+    "capEase_front": 0.3,
+    "capEase_back": 0.7
+   },
+   "pom": {
+    "back_length": 791.0,
+    "sleeve_length": 570.0,
+    "biceps": 524.9,
+    "chest": 1340.0,
+    "waist": 1300.0,
+    "hem": 1280.0,
+    "collar": 458.0
+   },
+   "body": {
+    "biceps": 320.0,
+    "bustSpan": 190.0,
+    "chest": 920,
+    "height": 1750,
+    "highBust": 880.0,
+    "hips": 932.0,
+    "hpsToBust": 265.0,
+    "hpsToWaistBack": 428.0,
+    "hpsToWaistFront": 448.0,
+    "neck": 378.0,
+    "shoulderToShoulder": 448.0,
+    "shoulderToWrist": 570.0,
+    "waist": 780.0,
+    "waistToHips": 203.0,
+    "wrist": 165.0
+   },
+   "warnings": [
+    "保留目标 460.3 mm（控制比率 0.217725）；常规目标参考 [378, 453.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 144.406
+   }
+  },
+  {
+   "id": "gb-xl-slim",
+   "model": "gb-xl",
+   "ease": "slim",
+   "chestEase": 280,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 652.4
+   },
+   "metrics": {
+    "chestWidth": 227.1,
+    "backWidth": 229.4,
+    "armholeWidth": 163.5,
+    "armholeRatio": 0.132,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 802.0,
+    "sleeve_length": 585.0,
+    "biceps": 484.9,
+    "chest": 1240.0,
+    "waist": 1200.0,
+    "hem": 1180.0,
+    "collar": 468.0
+   },
+   "body": {
+    "biceps": 340.0,
+    "bustSpan": 200.0,
+    "chest": 960,
+    "height": 1800,
+    "highBust": 920.0,
+    "hips": 964.0,
+    "hpsToBust": 270.0,
+    "hpsToWaistBack": 436.0,
+    "hpsToWaistFront": 456.0,
+    "neck": 388.0,
+    "shoulderToShoulder": 460.0,
+    "shoulderToWrist": 585.0,
+    "waist": 820.0,
+    "waistToHips": 206.0,
+    "wrist": 170.0
+   },
+   "warnings": [
+    "保留目标 470.4 mm（控制比率 0.212371）；常规目标参考 [388, 465.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 140.243
+   }
+  },
+  {
+   "id": "gb-xl-regular",
+   "model": "gb-xl",
+   "ease": "regular",
+   "chestEase": 339,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 668.4
+   },
+   "metrics": {
+    "chestWidth": 229.0,
+    "backWidth": 230.5,
+    "armholeWidth": 189.9,
+    "armholeRatio": 0.146,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 802.0,
+    "sleeve_length": 585.0,
+    "biceps": 500.9,
+    "chest": 1298.8,
+    "waist": 1258.8,
+    "hem": 1238.8,
+    "collar": 468.0
+   },
+   "body": {
+    "biceps": 340.0,
+    "bustSpan": 200.0,
+    "chest": 960,
+    "height": 1800,
+    "highBust": 920.0,
+    "hips": 964.0,
+    "hpsToBust": 270.0,
+    "hpsToWaistBack": 436.0,
+    "hpsToWaistFront": 456.0,
+    "neck": 388.0,
+    "shoulderToShoulder": 460.0,
+    "shoulderToWrist": 585.0,
+    "waist": 820.0,
+    "waistToHips": 206.0,
+    "wrist": 170.0
+   },
+   "warnings": [
+    "保留目标 470.4 mm（控制比率 0.212371）；常规目标参考 [388, 465.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 144.09
+   }
+  },
+  {
+   "id": "gb-xl-relaxed",
+   "model": "gb-xl",
+   "ease": "relaxed",
+   "chestEase": 420,
+   "stats": {
+    "pieces": 40,
+    "cutPieces": 45,
+    "byLayer": {
+     "interlining": 9,
+     "interfacing": 2,
+     "template": 2,
+     "lining": 9,
+     "shell": 18
+    },
+    "notches": 301,
+    "quilting": 72,
+    "area": 696.4
+   },
+   "metrics": {
+    "chestWidth": 234.5,
+    "backWidth": 234.7,
+    "armholeWidth": 220.8,
+    "armholeRatio": 0.16,
+    "capEase_front": 0.3,
+    "capEase_back": 0.6
+   },
+   "pom": {
+    "back_length": 802.0,
+    "sleeve_length": 585.0,
+    "biceps": 540.9,
+    "chest": 1380.0,
+    "waist": 1340.0,
+    "hem": 1320.0,
+    "collar": 468.0
+   },
+   "body": {
+    "biceps": 340.0,
+    "bustSpan": 200.0,
+    "chest": 960,
+    "height": 1800,
+    "highBust": 920.0,
+    "hips": 964.0,
+    "hpsToBust": 270.0,
+    "hpsToWaistBack": 436.0,
+    "hpsToWaistFront": 456.0,
+    "neck": 388.0,
+    "shoulderToShoulder": 460.0,
+    "shoulderToWrist": 585.0,
+    "waist": 820.0,
+    "waistToHips": 206.0,
+    "wrist": 170.0
+   },
+   "warnings": [
+    "保留目标 470.4 mm（控制比率 0.212371）；常规目标参考 [388, 465.6] mm，控制比率参考 [0, 0.2]，建议版师复核。"
+   ],
+   "checks": [
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-bend@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-arrive@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-overhang@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-shoulder-junction@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-side-profile@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-underarm-level@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-cap-biceps-height@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-biceps-from-chest@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-cap-ease@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-armhole-width@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-down-edge-facing@1",
+     "severity": "P1",
+     "status": "manual"
+    },
+    {
+     "actual": null,
+     "deviation": null,
+     "expected": null,
+     "reason": "需要人工核对",
+     "rule_id": "pm-vertical-pocket-inset@1",
+     "severity": "P1",
+     "status": "manual"
+    }
+   ],
+   "techpack": {
+    "ops": 121,
+    "fill": 151.096
+   }
+  }
+ ],
+ "models": {
+  "measured": {
+   "label": "量体模特 · 男 170",
+   "designation": "170 cm · 67.5 kg（实测 17 项）"
+  },
+  "gb-s": {
+   "label": "GB 165/84A",
+   "designation": "GB/T 1335.1 · S"
+  },
+  "gb-l": {
+   "label": "GB 175/92A",
+   "designation": "GB/T 1335.1 · L"
+  },
+  "gb-xl": {
+   "label": "GB 180/96A",
+   "designation": "GB/T 1335.1 · XL"
+  }
+ },
+ "eases": {
+  "slim": {
+   "label": "修身",
+   "chest": 280
+  },
+  "regular": {
+   "label": "标准",
+   "chest": 339
+  },
+  "relaxed": {
+   "label": "宽松",
+   "chest": 420
+  }
+ },
+ "intent": {
+  "garment_type": "down_jacket",
+  "style": {
+   "fit": "regular",
+   "shoulder": "set_in",
+   "sleeve": null,
+   "sleeve_cap": "rounded_set_in",
+   "neckline": null,
+   "collar": "zip_stand",
+   "collar_shape": "pointed",
+   "closure": "zipper",
+   "closure_count": null,
+   "pocket_button_count": null,
+   "pocket": "zip_vertical",
+   "pocket_shape": "rounded",
+   "cuff_shape": "plain",
+   "hem_shape": "straight",
+   "silhouette": null,
+   "waist_to_chest_ratio": null,
+   "length": null,
+   "hood": "none",
+   "front_placket_construction": null,
+   "drafting_profile": null,
+   "cuff_construction": null,
+   "sleeve_placket_shape": "continuous_binding",
+   "yoke_height_ratio": null,
+   "sleeve_cap_height_ratio": null,
+   "back_construction": "continuous",
+   "waist_dart_outline_mode": null,
+   "waist_dart_method": "dartless",
+   "back_pocket": null,
+   "pocket_grid_policy": "on_grid",
+   "chest_zip_pocket": "left",
+   "collar_hard_interlining": null,
+   "collar_tip_layers": null,
+   "cuff_finish": "plain",
+   "inner_wind_cuff": "none",
+   "waist_construction": null,
+   "wind_guard": "internal",
+   "drill_marks": null,
+   "hem_finish": "plain",
+   "hood_brim": "none",
+   "hood_channel": "none",
+   "hood_insulation": null,
+   "quilting_mode": "horizontal",
+   "opening_position": null,
+   "skirt_slit": null,
+   "skirt_panels": null,
+   "skirt_lining": null,
+   "trouser_cuff": null,
+   "trouser_pleats": null,
+   "trouser_darts": null,
+   "waist_finish": null
+  },
+  "fabric": {
+   "id": "downproof_nylon",
+   "label": "防绒尼龙面布",
+   "family": "woven",
+   "shrinkage_warp": 0.005,
+   "shrinkage_weft": 0.005,
+   "aliases": [
+    "防绒尼龙",
+    "防绒锦纶",
+    "downproof nylon"
+   ],
+   "validation_status": "engineering_seed_needs_swatch_test",
+   "care_assumption": "30C gentle wash, air dry",
+   "care_review_status": "finish and batch unverified",
+   "stretch_weft": null,
+   "weight_gsm": null,
+   "category": "防绒尼龙面布",
+   "catalog_version": "fabric-process-seeds@1.0",
+   "rate_sources": {
+    "warp": "catalog_default",
+    "weft": "catalog_default"
+   }
+  },
+  "measurements": {
+   "acrossBack": 400.0,
+   "acrossFront": 365.0,
+   "biceps": 295.0,
+   "chest": 940.0,
+   "crossSeam": 730.0,
+   "height": 1700.0,
+   "hips": 960.0,
+   "neck": 380.0,
+   "shoulderToShoulder": 445.0,
+   "waist": 830.0,
+   "waistToKnee": 560.0,
+   "wrist": 160.0,
+   "bustSpan": 180.0,
+   "highBust": 840.0,
+   "hpsToBust": 260.0,
+   "hpsToWaistBack": 420.0,
+   "hpsToWaistFront": 440.0,
+   "waistToHips": 200.0,
+   "shoulderToWrist": 555.0
+  },
+  "size_standard": "GB/T 1335.1-2008"
+ },
+ "shirt": {
+  "checks": [
+   {
+    "rule_id": "pm-men-shirt-balance@1",
+    "status": "fail",
+    "actual": 70.48435571471629,
+    "expected": [
+     20,
+     25
+    ],
+    "reason": "独立净样量测：男衬衫后片抬高"
+   },
+   {
+    "rule_id": "pm-men-front-shoulder@1",
+    "status": "pass",
+    "actual": 20.999999999999993,
+    "expected": [
+     21,
+     21
+    ],
+    "reason": "独立净样量测：men front肩斜定角"
+   },
+   {
+    "rule_id": "pm-men-back-shoulder@1",
+    "status": "pass",
+    "actual": 19.0,
+    "expected": [
+     19,
+     19
+    ],
+    "reason": "独立净样量测：men back肩斜定角"
+   },
+   {
+    "rule_id": "pm-back-width@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-yoke-dart@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-interfacing@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-cuff-overlap@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-allowance@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-underarm-overlap@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-orientation@1",
+    "status": "manual",
+    "actual": null,
+    "expected": [
+     1,
+     1
+    ],
+    "reason": "缺少可独立量测的净样语义或基准"
+   },
+   {
+    "rule_id": "pm-process-stitch@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-sequence@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-cut@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-diagram@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-width@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-thread@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-ease@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-language@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-process-style@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-tangent@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-transfer@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-perpendicular@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-back-rise@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-overlap@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-stand@1",
+    "status": "pass",
+    "actual": 30.0,
+    "expected": [
+     30,
+     30
+    ],
+    "reason": "独立净样量测：参考领座后中30、前25，前角圆头"
+   },
+   {
+    "rule_id": "pm-collar-offset@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-inner@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-outer@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-collar-design@1",
+    "status": "manual",
+    "actual": null,
+    "expected": null,
+    "reason": "需要人工核对"
+   },
+   {
+    "rule_id": "pm-crown-shoulder@1",
+    "status": "manual",
+    "actual": null,
+    "expected": [
+     0,
+     0
+    ],
+    "reason": "缺少可独立量测的净样语义或基准"
+   },
+   {
+    "rule_id": "pm-biceps-ease@1",
+    "status": "pass",
+    "actual": 100.0,
+    "expected": [
+     50,
+     200
+    ],
+    "reason": "独立净样量测：梭织袖肥减净上臂围参考50–200mm；200mm为既有工程防护值"
+   },
+   {
+    "rule_id": "pm-cap-ease-total@1",
+    "status": "pass",
+    "actual": 1.9417499403092506,
+    "expected": [
+     0,
+     15
+    ],
+    "reason": "独立净样量测：衬衫总吃势参考0–15mm；须另核分段"
+   },
+   {
+    "rule_id": "pm-stand-front@1",
+    "status": "warning",
+    "actual": 25.79100064912285,
+    "expected": [
+     25,
+     25
+    ],
+    "reason": "独立净样量测：参考领座前端闭合轴净高25mm"
+   }
+  ],
+  "revisions": [
+   {
+    "id": "s0",
+    "title": "首版",
+    "note": "审版通过的男衬衫 M 码：立领＋翻领、单胸袋、圆摆、六角克夫与宝剑头袖衩。",
+    "stats": {
+     "pieces": 23,
+     "cutPieces": 26,
+     "byLayer": {
+      "template": 6,
+      "shell": 13,
+      "interfacing": 4
+     },
+     "notches": 45,
+     "quilting": 0,
+     "area": 165.4
+    },
+    "metrics": {},
+    "pom": {
+     "back_length": 770.0,
+     "sleeve_length": 610.5,
+     "biceps": 400.0,
+     "cuff": 190.0,
+     "chest": 1040.0,
+     "waist": 930.0,
+     "hem": 1076.5,
+     "collar": 395.0
+    },
+    "techpack": {
+     "ops": 78,
+     "fill": null
+    }
+   },
+   {
+    "id": "s1",
+    "title": "袖长加长 1 cm",
+    "note": "成衣袖长 610.5 → 620.5 mm，其余成衣尺寸锁定。",
+    "stats": {
+     "pieces": 23,
+     "cutPieces": 26,
+     "byLayer": {
+      "template": 6,
+      "shell": 13,
+      "interfacing": 4
+     },
+     "notches": 45,
+     "quilting": 0,
+     "area": 168.2
+    },
+    "metrics": {},
+    "pom": {
+     "back_length": 770.0,
+     "sleeve_length": 620.5,
+     "biceps": 400.0,
+     "cuff": 190.0,
+     "chest": 1040.0,
+     "waist": 930.0,
+     "hem": 1076.5,
+     "collar": 395.0
+    },
+    "techpack": {
+     "ops": 78,
+     "fill": null
+    },
+    "diff": [
+     {
+      "id": "shirt-front-right",
+      "name": "右前",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "farm@cut.0",
+        "sem": "armhole_front",
+        "from": 87.4,
+        "to": 88.1
+       },
+       {
+        "edge": "fhem.0",
+        "sem": "hem",
+        "from": 280.2,
+        "to": 278.2
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-left",
+      "name": "左前",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "fl.hem.0.mirror",
+        "sem": "hem",
+        "from": 262.2,
+        "to": 260.2
+       },
+       {
+        "edge": "farm@cut.0.mirror",
+        "sem": "armhole_front",
+        "from": 87.4,
+        "to": 88.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-back",
+      "name": "后面",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "barm@back.0",
+        "sem": "armhole_back",
+        "from": 42.4,
+        "to": 49.3
+       },
+       {
+        "edge": "bhem.0",
+        "sem": "hem",
+        "from": 275.9,
+        "to": 278.7
+       },
+       {
+        "edge": "bhem.0.mirror",
+        "sem": "hem",
+        "from": 275.9,
+        "to": 278.7
+       },
+       {
+        "edge": "barm@back.0.mirror",
+        "sem": "armhole_back",
+        "from": 42.4,
+        "to": 49.3
+       }
+      ]
+     },
+     {
+      "id": "shirt-yoke",
+      "name": "后单干",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "yoke.join.0",
+        "sem": "yoke_seam",
+        "from": 206.4,
+        "to": 203.9
+       },
+       {
+        "edge": "yoke.join.0.mirror",
+        "sem": "yoke_seam",
+        "from": 206.4,
+        "to": 203.9
+       }
+      ]
+     },
+     {
+      "id": "shirt-sleeve",
+      "name": "面袖",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "sf.cap.0",
+        "sem": "sleeve_cap_front",
+        "from": 125.0,
+        "to": 55.0
+       },
+       {
+        "edge": "sf.cap.1",
+        "sem": "sleeve_cap_front",
+        "from": 120.3,
+        "to": 185.8
+       },
+       {
+        "edge": "sb.cap.reverse.0",
+        "sem": "sleeve_cap_back",
+        "from": 161.7,
+        "to": 214.4
+       },
+       {
+        "edge": "sb.cap.reverse.1",
+        "sem": "sleeve_cap_back",
+        "from": 94.9,
+        "to": 45.3
+       },
+       {
+        "edge": "sb.seam.0",
+        "sem": "sleeve_underarm_back",
+        "from": 424.4,
+        "to": 437.9
+       },
+       {
+        "edge": "sf.seam.reverse.0",
+        "sem": "sleeve_underarm_front",
+        "from": 424.4,
+        "to": 437.9
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-placket-left",
+      "name": "门襟（左）",
+      "kind": "changed",
+      "edges": []
+     },
+     {
+      "id": "shirt-cuff-outer",
+      "name": "克夫（面）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "cuff_wrist",
+        "from": 50.0,
+        "to": 225.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_outer",
+        "from": 50.0,
+        "to": 205.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-cuff-inner",
+      "name": "克夫（里）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "cuff_wrist",
+        "from": 50.0,
+        "to": 225.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_outer",
+        "from": 50.0,
+        "to": 205.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-placket-placket",
+      "name": "宝剑头袖衩",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 123.8
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 40.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 113.8
+       }
+      ]
+     },
+     {
+      "id": "shirt-binding-binding",
+      "name": "袖开叉包边",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "binding_end",
+        "from": 111.9,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_return",
+        "from": 111.9,
+        "to": 123.8
+       },
+       {
+        "edge": "0",
+        "sem": "binding_end",
+        "from": 111.9,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_end_allowance",
+        "from": 111.9,
+        "to": 10.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_attach",
+        "from": 111.9,
+        "to": 113.8
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-placket-left-net-template",
+      "name": "门襟净样",
+      "kind": "changed",
+      "edges": []
+     },
+     {
+      "id": "shirt-placket-placket-net-template",
+      "name": "袖衩净样",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "4",
+        "sem": "seam",
+        "from": 121.9,
+        "to": 123.8
+       },
+       {
+        "edge": "6",
+        "sem": "seam",
+        "from": 111.9,
+        "to": 113.8
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-placket-interfacing",
+      "name": "门襟衬（左）",
+      "kind": "changed",
+      "edges": []
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "去掉胸袋",
+    "note": "取消左胸贴袋：胸袋与胸袋净样两片移除，前片袋位标记一并去掉。",
+    "stats": {
+     "pieces": 21,
+     "cutPieces": 25,
+     "byLayer": {
+      "template": 5,
+      "shell": 12,
+      "interfacing": 4
+     },
+     "notches": 45,
+     "quilting": 0,
+     "area": 164.7
+    },
+    "metrics": {},
+    "pom": {
+     "back_length": 770.0,
+     "sleeve_length": 620.5,
+     "biceps": 400.0,
+     "cuff": 190.0,
+     "chest": 1040.0,
+     "waist": 930.0,
+     "hem": 1076.5,
+     "collar": 395.0
+    },
+    "techpack": {
+     "ops": 72,
+     "fill": null
+    },
+    "diff": [
+     {
+      "id": "shirt-cuff-outer",
+      "name": "克夫（面）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "cuff_wrist",
+        "from": 50.0,
+        "to": 225.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_outer",
+        "from": 50.0,
+        "to": 205.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-cuff-inner",
+      "name": "克夫（里）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "cuff_wrist",
+        "from": 50.0,
+        "to": 225.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_outer",
+        "from": 50.0,
+        "to": 205.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-placket-placket",
+      "name": "宝剑头袖衩",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 123.8
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 40.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 113.8
+       }
+      ]
+     },
+     {
+      "id": "shirt-binding-binding",
+      "name": "袖开叉包边",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "binding_end",
+        "from": 113.8,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_return",
+        "from": 113.8,
+        "to": 123.8
+       },
+       {
+        "edge": "0",
+        "sem": "binding_end",
+        "from": 113.8,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_end_allowance",
+        "from": 113.8,
+        "to": 10.0
+       }
+      ]
+     },
+     {
+      "id": "shirt-pocket",
+      "name": "胸袋",
+      "kind": "removed"
+     },
+     {
+      "id": "shirt-pocket-net-template",
+      "name": "胸袋净样",
+      "kind": "removed"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "下摆改平摆",
+    "note": "圆摆改为平下摆，前后片下摆线与侧缝长度联动。",
+    "stats": {
+     "pieces": 21,
+     "cutPieces": 25,
+     "byLayer": {
+      "template": 5,
+      "shell": 12,
+      "interfacing": 4
+     },
+     "notches": 45,
+     "quilting": 0,
+     "area": 166.8
+    },
+    "metrics": {},
+    "pom": {
+     "back_length": 770.0,
+     "sleeve_length": 620.5,
+     "biceps": 400.0,
+     "cuff": 190.0,
+     "chest": 1040.0,
+     "waist": 930.0,
+     "hem": 1076.5,
+     "collar": 395.0
+    },
+    "techpack": {
+     "ops": 72,
+     "fill": null
+    },
+    "diff": [
+     {
+      "id": "shirt-front-right",
+      "name": "右前",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "fside.1",
+        "sem": "side_front",
+        "from": 270.8,
+        "to": 325.6
+       },
+       {
+        "edge": "fhem.0",
+        "sem": "hem",
+        "from": 278.2,
+        "to": 266.6
+       },
+       {
+        "edge": "fr.outer.0",
+        "sem": "placket_outer",
+        "from": 679.0,
+        "to": 664.0
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-left",
+      "name": "左前",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "fl.attach.0.mirror",
+        "sem": "front_attachment",
+        "from": 680.9,
+        "to": 666.4
+       },
+       {
+        "edge": "fl.hem.0.mirror",
+        "sem": "hem",
+        "from": 260.2,
+        "to": 248.6
+       },
+       {
+        "edge": "fside.1.mirror",
+        "sem": "side_front",
+        "from": 270.8,
+        "to": 325.6
+       }
+      ]
+     },
+     {
+      "id": "shirt-back",
+      "name": "后面",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "bside.1",
+        "sem": "side_back",
+        "from": 270.8,
+        "to": 325.6
+       },
+       {
+        "edge": "bhem.0",
+        "sem": "hem",
+        "from": 278.7,
+        "to": 271.6
+       },
+       {
+        "edge": "bhem.0.mirror",
+        "sem": "hem",
+        "from": 278.7,
+        "to": 271.6
+       },
+       {
+        "edge": "bside.1.mirror",
+        "sem": "side_back",
+        "from": 270.8,
+        "to": 325.6
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-placket-left",
+      "name": "门襟（左）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "pl.outer.actual.0.mirror",
+        "sem": "placket_outer",
+        "from": 679.0,
+        "to": 664.0
+       },
+       {
+        "edge": "pl.attach.actual.0.mirror",
+        "sem": "placket_attach",
+        "from": 680.9,
+        "to": 666.4
+       }
+      ]
+     },
+     {
+      "id": "shirt-cuff-outer",
+      "name": "克夫（面）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "cuff_wrist",
+        "from": 50.0,
+        "to": 225.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_outer",
+        "from": 50.0,
+        "to": 205.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-cuff-inner",
+      "name": "克夫（里）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "cuff_wrist",
+        "from": 50.0,
+        "to": 225.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_outer",
+        "from": 50.0,
+        "to": 205.0
+       },
+       {
+        "edge": "0",
+        "sem": "cuff_end",
+        "from": 50.0,
+        "to": 14.1
+       }
+      ]
+     },
+     {
+      "id": "shirt-placket-placket",
+      "name": "宝剑头袖衩",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 14.1
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 123.8
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 40.0
+       },
+       {
+        "edge": "0",
+        "sem": "seam",
+        "from": 30.0,
+        "to": 113.8
+       }
+      ]
+     },
+     {
+      "id": "shirt-binding-binding",
+      "name": "袖开叉包边",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "binding_end",
+        "from": 113.8,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_return",
+        "from": 113.8,
+        "to": 123.8
+       },
+       {
+        "edge": "0",
+        "sem": "binding_end",
+        "from": 113.8,
+        "to": 20.0
+       },
+       {
+        "edge": "0",
+        "sem": "binding_end_allowance",
+        "from": 113.8,
+        "to": 10.0
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-placket-left-net-template",
+      "name": "门襟净样",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "placket_outer",
+        "from": 679.0,
+        "to": 664.0
+       },
+       {
+        "edge": "3",
+        "sem": "placket_attach",
+        "from": 680.9,
+        "to": 666.4
+       }
+      ]
+     },
+     {
+      "id": "shirt-front-placket-interfacing",
+      "name": "门襟衬（左）",
+      "kind": "changed",
+      "edges": [
+       {
+        "edge": "0",
+        "sem": "bond_boundary",
+        "from": 671.0,
+        "to": 656.0
+       },
+       {
+        "edge": "3",
+        "sem": "bond_boundary",
+        "from": 672.0,
+        "to": 657.2
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "fit": "regular",
+   "shoulder": "set_in",
+   "sleeve": "long",
+   "hem_shape": "shirttail",
+   "collar": "stand_and_leaf",
+   "pocket": "single_chest"
+  },
+  "fabric": {
+   "category": "woven",
+   "shrinkage_warp": 0,
+   "shrinkage_weft": 0
+  },
+  "baseSize": "M",
+  "method": "logic:men-shirt.proportional-cn@0.8",
+  "components": [
+   {
+    "id": "front",
+    "type": "bodice_front",
+    "layer": "shell",
+    "evidence": "基础原型"
+   },
+   {
+    "id": "back",
+    "type": "bodice_back",
+    "layer": "shell",
+    "evidence": "基础原型"
+   },
+   {
+    "id": "placket",
+    "type": "placket",
+    "layer": "shell",
+    "evidence": "placket"
+   },
+   {
+    "id": "pocket",
+    "type": "pocket",
+    "layer": "shell",
+    "evidence": "pocket"
+   },
+   {
+    "id": "back_yoke",
+    "type": "back_yoke",
+    "layer": "shell",
+    "evidence": "resolved:shirt-back-structure@1.0"
+   }
+  ],
+  "features": [
+   {
+    "type": "placket",
+    "target": "front",
+    "method": null
+   },
+   {
+    "type": "waist_shaping",
+    "target": "bodice",
+    "method": "front_back_waist_darts"
+   },
+   {
+    "type": "pocket",
+    "target": "garment",
+    "method": null
+   }
+  ]
+ }
+}

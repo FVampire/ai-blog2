@@ -121,7 +121,7 @@
 .embedStage { position: relative; aspect-ratio: 16 / 10; background: var(--sm-paper); }
 .embedStage img { object-fit: cover; }
 .embedStage iframe { display: block; width: 100%; height: 100%; border: 0; }
-.embedStart { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: rgba(31, 37, 34, .3); }
+.embedStart { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: rgba(31, 37, 34, .3); }
 .embedStart button { padding: 18px 30px; border: 0; border-radius: 6px; background: var(--sm-cinnabar); color: white; font: 500 17px var(--sm-serif); cursor: pointer; box-shadow: 0 16px 40px rgba(0, 0, 0, .25); }
 .embedStart button b { margin-left: 14px; font-weight: 400; }
 .embedStart small { color: white; font-size: 12px; text-shadow: 0 1px 8px rgba(0, 0, 0, .4); }
@@ -160,4 +160,33 @@
   .featureBody { grid-template-columns: 1fr; gap: 16px; }
   .featureStage { position: static; order: -1; }
   .featureList button span { display: none; }
+}
+
+/* SEAM 打版工作台（agent 版） */
+.heroEmbed { margin-top: 56px; box-shadow: 0 44px 100px -50px rgba(40, 30, 15, .55); }
+.stageShot { margin: 0; overflow: hidden; border: 1px solid var(--sm-line); border-radius: 12px; background: white; box-shadow: 0 30px 70px -45px rgba(40, 30, 15, .55); }
+.stageShot img { display: block; width: 100%; height: auto; }
+.stageShot figcaption { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 14px; border-top: 1px solid var(--sm-line); }
+.stageShot code { padding: 2px 8px; border-radius: 999px; background: var(--sm-deep); color: var(--sm-pine); font-size: 12px; }
+.revisions, .profileSec { padding: 104px max(28px, calc((100vw - 1320px) / 2)); }
+.revisions { background: var(--sm-card); border-block: 1px solid var(--sm-line); }
+.revLog { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin: 0; padding: 0; list-style: none; background: var(--sm-line); border: 1px solid var(--sm-line); }
+.revLog li { display: flex; gap: 16px; padding: 24px 22px; background: var(--sm-card); }
+.revLog li > span { color: var(--sm-gold); font: 400 22px Georgia, serif; }
+.revLog blockquote { margin: 0; font: 500 16px/1.6 var(--sm-serif); }
+.revLog blockquote em { display: block; margin-bottom: 4px; color: var(--sm-muted); font: 400 11px var(--sm-serif); font-style: normal; letter-spacing: .1em; }
+.revLog p { margin-top: 10px; color: var(--sm-muted); font-size: 13px; line-height: 1.7; }
+.revLog code { display: inline-block; margin-top: 10px; color: var(--sm-pine); font-size: 11px; }
+.profile { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+.profileList { display: grid; gap: 18px; margin: 0 0 28px; padding: 0; list-style: none; color: var(--sm-muted); font-size: 14px; line-height: 1.8; }
+.profileList b { display: block; color: var(--sm-ink); font: 500 18px var(--sm-serif); }
+.profileTable { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.profileTable th { padding: 8px 10px; border-bottom: 1px solid var(--sm-line); color: var(--sm-muted); font-weight: 500; text-align: left; }
+.profileTable td { padding: 9px 10px; border-bottom: 1px solid var(--sm-line); }
+.profileNote { margin-top: 12px; color: var(--sm-muted); font-size: 12px; }
+@media (max-width: 900px) {
+  .revisions, .profileSec { padding: 72px 16px; }
+  .revLog { grid-template-columns: 1fr; }
+  .profile { grid-template-columns: 1fr; gap: 24px; }
+  .heroEmbed { margin-top: 36px; }
 }

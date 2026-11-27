@@ -13,4 +13,5 @@ export const PROJECT_MEDIA_DIRS = [
   'projects/moling/video',
   'projects/ai-garment-pattern-agent/studio/shots-r5',
   'projects/ai-garment-pattern-agent/studio/video-r3',
+  'projects/ai-garment-pattern-agent/studio/agent-media-r1',
 ];
