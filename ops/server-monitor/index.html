@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>服务器监控 · FVampire</title>
+  <link rel="stylesheet" href="./monitor.css">
+  <script src="./monitor.js" defer></script>
+  <script src="./fail2ban.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="eyebrow">FVAMPIRE / OPERATIONS</p><h1>服务器监控</h1><p class="muted">主机资源、服务可用性和安全观测</p></div>
+    <div class="actions"><a href="./security-report/">安全观察台 ↗</a><button id="refresh">刷新数据</button></div>
+  </header>
+  <p id="status" role="status">正在读取监控数据…</p>
+  <section class="cards" aria-label="主机概况">
+    <article><h2>CPU 使用率</h2><strong id="cpu">—</strong><small id="cpu-alert"></small></article>
+    <article><h2>内存使用率</h2><strong id="memory">—</strong><small id="memory-alert"></small></article>
+    <article><h2>根分区使用率</h2><strong id="disk">—</strong><small id="disk-alert"></small></article>
+    <article><h2>1 分钟负载</h2><strong id="load">—</strong><small id="uptime"></small></article>
+  </section>
+  <section class="panel">
+    <div class="section-head"><div><h2>资源趋势</h2><p class="muted">分段平均值 · 缺失数据留空</p></div>
+      <div class="actions" aria-label="时间范围">
+        <button data-window="1h" aria-pressed="false">1 小时</button>
+        <button data-window="24h" aria-pressed="true">24 小时</button>
+        <button data-window="7d" aria-pressed="false">7 天</button>
+      </div>
+    </div>
+    <p id="legend" class="muted"></p>
+    <svg id="chart" viewBox="0 0 740 224" role="img" aria-label="CPU、内存和磁盘历史趋势"></svg>
+    <div class="axis muted"><span id="from"></span><span id="to"></span></div>
+  </section>
+  <section class="panel">
+    <h2>服务探测</h2><p class="muted">从本机检查 TCP 端口能否连接。应用响应和公网可用性需单独验证。</p>
+    <ul id="services"></ul>
+  </section>
+  <section class="panel">
+    <div class="section-head"><div><h2>安全观测</h2><p class="muted">最近 24 小时的安全观察台摘要</p></div><a href="./security-report/">打开原始报告 ↗</a></div>
+    <p id="security-state" class="muted"></p>
+    <div id="security-detail" hidden>
+      <div id="category-summary" class="actions security-controls" aria-label="最近事件最多的分类"></div>
+      <div class="actions security-controls">
+        <label>搜索 IP 或事件 <input type="search" id="security-query" placeholder="如 SSH 登录失败"></label>
+        <label>分类 <select id="security-category"><option value="">全部</option></select></label>
+      </div>
+      <p id="security-count" class="muted" aria-live="polite"></p>
+      <div class="table-wrap" tabindex="0">
+        <table><caption>可疑来源排行</caption><thead><tr><th>来源 IP</th><th>事件数</th><th>分类</th><th>最近出现</th></tr></thead><tbody id="sources"></tbody></table>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table><caption>最近事件</caption><thead><tr><th>时间</th><th>来源 IP</th><th>分类</th><th>脱敏目标</th><th>状态</th></tr></thead><tbody id="events"></tbody></table>
+      </div>
+    </div>
+  </section>
+  <section class="panel" aria-labelledby="fail2ban-title">
+    <h2 id="fail2ban-title">SSH 封禁 · Fail2ban</h2>
+    <p id="fail2ban-status" class="muted" role="status">正在读取封禁状态…</p>
+    <div class="table-wrap" tabindex="0">
+      <table>
+        <caption>当前封禁</caption>
+        <thead><tr><th scope="col">IP 地址</th><th scope="col">封禁原因</th><th scope="col">开始时间</th><th scope="col">剩余时间</th></tr></thead>
+        <tbody id="fail2ban-active"></tbody>
+      </table>
+    </div>
+    <div class="table-wrap" tabindex="0">
+      <table>
+        <caption>最近封禁记录（24 小时，最多 50 条）</caption>
+        <thead><tr><th scope="col">IP 地址</th><th scope="col">封禁原因</th><th scope="col">开始时间</th></tr></thead>
+        <tbody id="fail2ban-history"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>

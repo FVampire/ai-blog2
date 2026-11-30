@@ -1,0 +1,21 @@
+# Include inside the existing HTTPS server block for the monitor subdomain.
+location = /ops {
+    return 302 /ops/;
+}
+
+location ^~ /ops/ {
+    alias /opt/server-monitor/web/;
+    index index.html;
+    autoindex off;
+    auth_basic "Operations";
+    auth_basic_user_file /etc/nginx/server-monitor.htpasswd;
+    add_header Cache-Control "no-store" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Robots-Tag "noindex" always;
+    add_header Content-Security-Policy "default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'" always;
+
+    location = /ops/snapshot.json {
+        alias /var/lib/server-monitor/public/snapshot.json;
+        default_type application/json;
+    }
+}

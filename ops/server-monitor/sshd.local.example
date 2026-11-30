@@ -1,0 +1,11 @@
+# Review the effective jail, SSH port, backend and allowlist before using.
+# This example deliberately leaves the jail disabled.
+[sshd]
+enabled = false
+mode = normal
+backend = systemd
+port = ssh
+usedns = no
+findtime = 10m
+maxretry = 8
+bantime = 15m

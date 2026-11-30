@@ -10,6 +10,7 @@ export const PROJECT_MEDIA_DIRS = [
   'projects/wardrobe-lab/media',
   'projects/wardrobe-lab/lucy',
   'projects/moling/shots-r6',
+  'projects/moling/real-r1',
   'projects/moling/video',
   'projects/ai-garment-pattern-agent/studio/shots-r5',
   'projects/ai-garment-pattern-agent/studio/video-r3',

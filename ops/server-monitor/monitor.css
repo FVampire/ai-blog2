@@ -1,0 +1,35 @@
+:root{color-scheme:dark;--bg:#0a101b;--panel:#131e2e;--border:#2e4157;--text:#edf4fc;--muted:#aebfd3;--accent:#6cddff;--warn:#ffd37a;--error:#ff9d9d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,sans-serif}
+main{width:min(1120px,calc(100% - 32px));margin:40px auto 60px}
+header,.section-head,.actions,.axis{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em}
+h2{font-size:17px}
+.eyebrow{color:var(--accent);letter-spacing:.15em;font-size:12px;font-weight:700}
+.muted,small{color:var(--muted)}
+a{color:var(--accent);text-underline-offset:.23em}
+button{font:inherit;border:1px solid var(--border);border-radius:8px;background:var(--panel);color:var(--text);min-height:40px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#status{margin:20px 0;padding:10px 14px;border:1px solid var(--border);border-radius:8px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+article,.panel{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px}
+article strong{display:block;font-size:30px;font-variant-numeric:tabular-nums}
+small{display:block;min-height:1.6em}
+.panel{margin-top:12px}
+#chart{display:block;width:100%;max-height:280px;margin-top:10px;overflow:visible}
+.axis,#legend{font-size:13px}
+#legend{margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+#services{list-style:none;padding:0;margin:12px 0 0}
+#services li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--border)}
+.security-controls{justify-content:start;margin:12px 0}
+input,select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:6px 8px;max-width:100%}
+.table-wrap{overflow:auto;margin-top:16px}
+table{width:100%;min-width:520px;border-collapse:collapse;font-size:14px}
+caption{text-align:left;font-weight:700;padding-bottom:6px}
+td,th{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
+th{color:var(--muted)}
+[data-level=warning]{color:var(--warn)}
+[data-level=critical]{color:var(--error)}
+@media(max-width:680px){main{margin-top:24px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.panel,article{padding:12px}}

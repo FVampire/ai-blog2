@@ -1,0 +1,16 @@
+.summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.summary-grid h3{font-size:14px;margin:0;color:var(--muted)}
+.summary-grid article{background:var(--bg)}
+#trend-state{margin-top:8px}
+.chart-scroll{overflow-x:auto;margin-top:12px}
+.trend-chart{display:grid;grid-auto-columns:minmax(21px,1fr);grid-auto-flow:column;gap:4px}
+.trend-chart button{display:flex;flex-direction:column;align-items:center;padding:0;border:0;background:transparent;min-width:0;font-size:11px}
+.trend-chart button:focus-visible{outline-offset:-2px}
+.bar-track{display:flex;align-items:flex-end;justify-content:center;width:100%;height:124px;border-bottom:1px solid var(--border)}
+.bar-fill{height:max(2px,var(--bar-height));width:72%;border-radius:4px 4px 0 0;background:#4583a4}
+.trend-chart button:hover .bar-fill,.trend-chart button[aria-pressed=true] .bar-fill{background:var(--accent)}
+.bar-label{height:22px;color:var(--muted)}
+.hour-detail{min-height:1.6em;margin:10px 0;font-variant-numeric:tabular-nums}
+#trend-records summary{color:var(--accent);cursor:pointer;width:fit-content}
+.trend-note{margin-top:12px;font-size:13px}
+@media(max-width:540px){.summary-grid{grid-template-columns:1fr}.summary-grid article{display:flex;align-items:center;justify-content:space-between;gap:8px}}

@@ -1,0 +1,21 @@
+[Unit]
+Description=Collect a local server-monitor snapshot
+After=network.target
+
+[Service]
+Type=oneshot
+User=server-monitor
+Group=server-monitor
+StateDirectory=server-monitor
+StateDirectoryMode=0755
+UMask=0077
+Environment=PYTHONUTF8=1
+ExecStart=/usr/bin/python3 /opt/server-monitor/collect.py --state /var/lib/server-monitor --check Nginx:443
+TimeoutStartSec=30
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+RestrictAddressFamilies=AF_UNIX AF_INET
+IPAddressDeny=any
+IPAddressAllow=localhost

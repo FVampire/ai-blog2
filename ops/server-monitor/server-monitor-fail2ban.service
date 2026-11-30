@@ -1,0 +1,17 @@
+[Unit]
+Description=Export Fail2ban SSH status for the local dashboard
+After=fail2ban.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B /opt/server-monitor/collect-fail2ban.py --output /etc/nginx/fvampire.top/ops-dashboard/fail2ban/status.json
+TimeoutStartSec=20
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/etc/nginx/fvampire.top/ops-dashboard/fail2ban
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=

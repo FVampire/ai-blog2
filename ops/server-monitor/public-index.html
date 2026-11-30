@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>服务状态 · FVampire</title>
+  <link rel="stylesheet" href="/status.css">
+  <script src="/status.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1>服务状态</h1><p class="muted">FVampire</p></div>
+    <a href="https://www.fvampire.top/">访问博客 ↗</a>
+  </header>
+  <section class="panel" aria-labelledby="blog-status-title">
+    <div class="section-head">
+      <h2 id="blog-status-title">博客</h2>
+      <strong id="blog-status" role="status">正在检查…</strong>
+    </div>
+    <p id="blog-checked" class="muted">从服务器检查博客首页响应</p>
+  </section>
+  <section class="panel" aria-labelledby="abnormal-title">
+    <h2 id="abnormal-title">异常访问 · 最近 24 小时</h2>
+    <p id="abnormal-note" class="muted" role="status">正在读取汇总…</p>
+    <div class="summary-grid">
+      <article><h3>网页扫描与注入探测</h3><strong id="abnormal-web">—</strong></article>
+      <article><h3>登录失败与探测</h3><strong id="abnormal-login">—</strong></article>
+      <article><h3>端口扫描与敏感端口探测</h3><strong id="abnormal-ports">—</strong></article>
+    </div>
+  </section>
+  <section class="panel" aria-labelledby="trend-title">
+    <div class="section-head">
+      <h2 id="trend-title">按小时查看活动</h2>
+      <label>类别
+        <select id="trend-category">
+          <option value="all">全部</option>
+          <option value="web">网页扫描</option>
+          <option value="login">登录失败与探测</option>
+          <option value="ports">端口扫描</option>
+        </select>
+      </label>
+    </div>
+    <p id="trend-state" class="muted" role="status">正在读取活动趋势…</p>
+    <div class="chart-scroll">
+      <div id="trend-chart" class="trend-chart" aria-label="每小时异常访问次数"></div>
+    </div>
+    <p id="trend-detail" class="hour-detail" aria-live="polite"></p>
+    <details id="trend-records" hidden>
+      <summary>查看各时段记录</summary>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">时段（北京时间）</th><th scope="col">网页扫描</th><th scope="col">登录失败与探测</th><th scope="col">端口扫描</th></tr></thead>
+          <tbody id="trend-rows"></tbody>
+        </table>
+      </div>
+    </details>
+    <p class="muted trend-note">按北京时间分组，首尾时段可能不足一小时。探测计数用于观察活动量。</p>
+  </section>
+  <section class="panel" aria-labelledby="recent-title">
+    <div class="section-head">
+      <h2 id="recent-title">近期异常访问</h2>
+      <label>事件类型
+        <select id="recent-category">
+          <option value="all">全部</option>
+          <option value="web">网页探测</option>
+          <option value="injection">注入探测</option>
+          <option value="login">登录相关</option>
+          <option value="port">端口探测</option>
+        </select>
+      </label>
+    </div>
+    <p class="muted trend-note">基于最近 150 条事件摘录，按北京时间每 15 分钟合并同类记录。</p>
+    <p id="recent-state" class="muted trend-note" role="status">正在读取近期记录…</p>
+    <div class="table-wrap" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">约略时间</th><th scope="col">事件类型</th><th scope="col">处理结果</th><th scope="col">次数</th></tr></thead>
+        <tbody id="recent-rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>
