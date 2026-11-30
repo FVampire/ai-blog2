@@ -42,6 +42,7 @@ export async function POST(request: NextRequest) {
     ...process.env,
     APP_DIR: appDir,
     DEPLOY_BRANCH: branch,
+    DEPLOY_EXPECTED_COMMIT: typeof body.after === 'string' && /^[a-f0-9]{40}$/i.test(body.after) ? body.after : '',
     // PATH 应由 deploy.sh 或 systemd/pm2 环境提供。
     PATH: process.env.PATH || '',
     CI: 'true',

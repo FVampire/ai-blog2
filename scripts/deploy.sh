@@ -30,10 +30,29 @@ cd "$APP_DIR"
 
 # 如果是 bare repo hook 触发，工作目录已经是部署目录，跳过 pull
 if [ "${SKIP_GIT_PULL:-}" != "1" ]; then
-  echo "$LOG_PREFIX Pulling latest code..."
-  git fetch origin
+  remote=origin
+  fetch_branch() {
+    GIT_TERMINAL_PROMPT=0 timeout --kill-after=5s "${DEPLOY_FETCH_TIMEOUT:-90s}" \
+      git fetch --no-tags "$1" "refs/heads/$BRANCH:refs/remotes/$1/$BRANCH"
+  }
+  echo "$LOG_PREFIX Fetching $remote/$BRANCH..."
+  if ! fetch_branch "$remote"; then
+    remote=github
+    git remote get-url "$remote" >/dev/null
+    echo "$LOG_PREFIX Primary fetch failed. Trying $remote/$BRANCH..."
+    # A manual deployment has no push payload. Verify the mirror against origin.
+    expected=${DEPLOY_EXPECTED_COMMIT:-}
+    if [[ -z "$expected" ]]; then
+      expected=$(GIT_TERMINAL_PROMPT=0 timeout --kill-after=5s 15s git ls-remote --exit-code origin "refs/heads/$BRANCH" | cut -f1)
+    fi
+    fetch_branch "$remote"
+    if [[ ! "$expected" =~ ^[0-9a-fA-F]{40}$ ]] || ! git merge-base --is-ancestor "$expected" "refs/remotes/$remote/$BRANCH"; then
+      echo "$LOG_PREFIX ERROR: GitHub mirror does not contain the expected commit." >&2
+      exit 1
+    fi
+  fi
   git checkout "$BRANCH"
-  git pull origin "$BRANCH"
+  git merge --ff-only "refs/remotes/$remote/$BRANCH"
 fi
 
 echo "$LOG_PREFIX Installing dependencies..."
