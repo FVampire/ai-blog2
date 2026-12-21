@@ -577,3 +577,34 @@
     aspect-ratio: 16 / 10;
   }
 }
+
+html[data-skin] .archiveLayout {
+  background: transparent;
+  color: var(--on-page);
+}
+html[data-skin] .archiveLayout .index {
+  inset: auto;
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--divider);
+  color: inherit;
+  backdrop-filter: none;
+}
+html[data-skin] .index > p, html[data-skin] .count { color: var(--subtle); }
+html[data-skin] .index nav .active::before { background: var(--highlight); box-shadow: none; }
+html[data-skin] .stamp { display: none; }
+html[data-skin] .docbar, html[data-skin] .record {
+  background: var(--surface-fill);
+  border-radius: var(--panel-radius);
+  color: var(--v6-ink);
+}
+html[data-skin] .docbar { flex-wrap: wrap; gap: 8px; }
+html[data-skin] .record figure {
+  border-radius: var(--control-radius);
+  border-color: var(--v6-line);
+  overflow: hidden;
+  padding: 0;
+}
+html[data-skin] .recordCopy li { background: var(--v6-soft); border-radius: var(--tag-radius); }
+html[data-skin] .archiveMain h1, html[data-skin] .recordCopy h2 { font-family: var(--title-font); }
+html[data-skin="scifi"] .record, html[data-skin="scifi"] .docbar { corner-shape: bevel; }

@@ -139,11 +139,6 @@ body::before {
   background: var(--v6-paper);
   font: 11px var(--font-mono);
 }
-.theme-toggle {
-  border: 0;
-  min-width: 44px;
-  font-size: 27px;
-}
 
 /* compact footer */
 .footer {
@@ -635,6 +630,7 @@ body::before {
 .archive-main {
   padding: 30px 32px;
   min-width: 0;
+  container: archive / inline-size;
 }
 .archive-main > h1 {
   margin: 18px 0 5px;
@@ -1141,6 +1137,15 @@ body::before {
   }
 }
 
+/* The sidebar can leave very little title space even on a desktop viewport. */
+@container archive (max-width: 700px) {
+  .archive-columns, .archive-record {
+    grid-template-columns: 90px minmax(0, 1fr) 108px 35px;
+    gap: 12px;
+  }
+  .archive-columns > :nth-child(3), .archive-record-tags { display: none; }
+}
+
 @media (max-width: 900px) {
   .header {
     height: 72px;
@@ -1201,9 +1206,6 @@ body::before {
 }
 
 @media (max-width: 680px) {
-  .header-actions .theme-toggle {
-    display: none;
-  }
   .footer {
     padding: 0 16px;
   }

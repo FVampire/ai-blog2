@@ -265,3 +265,23 @@
 .cardIcon { width: 38px; height: 38px; border: 1px solid var(--v6-line); border-radius: 4px; color: var(--v6-accent); background: transparent; }
 .badge, .tags span { border-radius: 3px; background: transparent; }
 .provider { border-color: var(--v6-line); }
+
+html[data-skin] .page { color: var(--on-page); }
+html[data-skin] .categoryHeading { border-color: var(--divider); }
+html[data-skin] .categoryHeading h2 { color: var(--on-page); font-family: var(--title-font); }
+html[data-skin] .categoryDesc { color: var(--subtle); }
+html[data-skin] .card {
+  color: var(--v6-ink);
+  background: var(--surface-fill);
+  border-radius: var(--panel-radius);
+}
+html[data-skin] .cardIcon {
+  background: var(--control-fill);
+  border-radius: var(--control-radius);
+  box-shadow: var(--control-shadow);
+}
+html[data-skin] .tags span { border-radius: var(--tag-radius); background: var(--v6-soft); }
+html[data-skin="scifi"] .card, html[data-skin="scifi"] .cardIcon { corner-shape: bevel; }
+@container (max-width: 520px) {
+  html[data-skin] .grid { grid-template-columns: minmax(0, 1fr); }
+}

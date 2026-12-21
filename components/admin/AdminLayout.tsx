@@ -8,6 +8,7 @@ import { useRouter, usePathname } from 'next/navigation';
 import AdminIcon, { AdminIconName } from './AdminIcon';
 import { authJson, clearAdminCredentials } from './authFetch';
 import ToastContainer from './Toast';
+import { useTheme } from '../../contexts/ThemeContext';
 
 interface AdminLayoutProps {
   children: React.ReactNode;
@@ -66,7 +67,7 @@ const AdminLayout: React.FC<AdminLayoutProps> = ({ children }) => {
   const [user, setUser] = useState<AdminUser | null>(null);
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [pendingComments, setPendingComments] = useState(0);
-  const [theme, setTheme] = useState<'light' | 'dark'>('light');
+  const { mode: theme, selectMode } = useTheme();
 
   useEffect(() => {
     // One-time cleanup for sessions created before cookie-only authentication.
@@ -89,20 +90,13 @@ const AdminLayout: React.FC<AdminLayoutProps> = ({ children }) => {
     };
   }, [router]);
 
-  useEffect(() => {
-    setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-  }, []);
-
   const handleLogout = () => {
     clearAdminCredentials();
     router.push('/admin/login');
   };
 
   const toggleTheme = () => {
-    const next = theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem('site-theme', next);
-    setTheme(next);
+    selectMode(theme === 'dark' ? 'light' : 'dark');
   };
 
   const isActive = (path: string) => path === '/admin' ? pathname === path : pathname?.startsWith(path);

@@ -413,7 +413,6 @@ a:hover {
   font-size: 11px;
 }
 
-.theme-toggle { min-width: 38px; font-size: 19px; }
 
 html[data-theme='dark'] body::before {
   background: radial-gradient(ellipse at 20% 40%, rgba(0, 240, 255, 0.06), transparent 48%),
@@ -448,15 +447,9 @@ html[data-theme='dark'] .blog-card-excerpt,
 html[data-theme='dark'] .blog-card-date,
 html[data-theme='dark'] .blog-card-author { color: #a8b4c0; }
 
-html[data-theme='dark'] .sp-search-page,
-html[data-theme='dark'] .sp-search-main { background: var(--bg-page) !important; }
-html[data-theme='dark'] .sp-search-title,
-html[data-theme='dark'] .sr-result-title { color: var(--text-primary) !important; }
-html[data-theme='dark'] .sp-search-input-wrapper,
-html[data-theme='dark'] .sp-type-btn,
-html[data-theme='dark'] .sp-load-more,
-html[data-theme='dark'] .sr-result-card,
-html[data-theme='dark'] .sr-similarity-inner {
+html[data-theme='dark']:not([data-skin]) :is(.sp-search-page, .sp-search-main) { background: var(--bg-page) !important; }
+html[data-theme='dark']:not([data-skin]) :is(.sp-search-title, .sr-result-title) { color: var(--text-primary) !important; }
+html[data-theme='dark']:not([data-skin]) :is(.sp-search-input-wrapper, .sp-type-btn, .sp-load-more, .sr-result-card, .sr-similarity-inner) {
   background: #151e28 !important;
   color: var(--text-primary) !important;
   border-color: #2b3743 !important;

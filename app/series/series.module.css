@@ -138,3 +138,15 @@
     grid-template-columns: 1fr;
   }
 }
+
+html[data-skin] .detail {
+  color: var(--v6-ink);
+  margin: 24px auto;
+  background: var(--surface-fill);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--v6-shadow);
+}
+html[data-skin] .cover, html[data-skin] .heroImage { border-radius: var(--panel-radius); }
+html[data-skin] .card:hover h2, html[data-skin] .toc a:hover { color: var(--v6-accent); }
+html[data-skin] .progressTrack { background: var(--v6-soft); border-radius: var(--tag-radius); height: 7px; }
+html[data-skin] .progressTrack span { background: var(--selected-fill); }

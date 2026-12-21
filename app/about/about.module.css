@@ -203,3 +203,14 @@ html[data-theme='dark'] .portrait span {
     justify-items: start;
   }
 }
+
+html[data-skin] .page {
+  width: min(1080px, calc(100% - 32px));
+  margin-block: 28px;
+  padding: clamp(20px, 4vw, 48px);
+  border-radius: var(--panel-radius);
+  background: var(--surface-fill);
+  box-shadow: var(--v6-shadow);
+}
+html[data-skin] .pageTitle, html[data-skin] .name { font-weight: 700; }
+html[data-skin="scifi"] .page { corner-shape: bevel; }

@@ -1,30 +1,109 @@
-'use client';
+"use client";
 
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, {
+  createContext,
+  useContext,
+  useLayoutEffect,
+  useState,
+} from "react";
 
-type Theme = 'light' | 'dark';
+import { usePathname } from "next/navigation";
 
-const ThemeContext = createContext<{ theme: Theme; toggleTheme: () => void }>({
-  theme: 'light',
-  toggleTheme: () => undefined,
+import { type Mode, type Skin, skinIds, skins } from "../lib/site-theme";
+
+interface ThemePreference {
+  skin: Skin;
+  mode: Mode;
+}
+
+const ThemeContext = createContext<
+  ThemePreference & {
+    selectSkin: (skin: Skin) => void;
+    selectMode: (mode: Mode) => void;
+  }
+>({
+  skin: "notebook",
+  mode: "light",
+  selectSkin: () => undefined,
+  selectMode: () => undefined,
 });
 
-export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>('light');
+function readPreference(): ThemePreference {
+  const root = document.documentElement.dataset;
+  let skin = root.skin;
+  let mode = root.notebookMode;
+  try {
+    skin = localStorage.getItem("site-skin") ?? "notebook";
+    const savedMode = localStorage.getItem("site-theme");
+    mode =
+      savedMode === "dark" || savedMode === "light"
+        ? savedMode
+        : matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+  } catch {
+    // The selection still works in memory if cookies/storage are blocked.
+  }
+  return {
+    skin: skinIds.find((id) => id === skin) ?? "notebook",
+    mode: mode === "dark" ? "dark" : "light",
+  };
+}
 
-  useEffect(() => {
-    const active = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
-    setTheme(active);
+export function ThemeProvider({ children }: { children: React.ReactNode }) {
+  const isAdmin = usePathname().startsWith("/admin");
+  const [preference, setPreference] = useState<ThemePreference | null>(null);
+
+  useLayoutEffect(() => {
+    setPreference(readPreference());
+    const sync = (event: StorageEvent) => {
+      if (
+        !event.key ||
+        event.key === "site-skin" ||
+        event.key === "site-theme"
+      ) {
+        setPreference(readPreference());
+      }
+    };
+    window.addEventListener("storage", sync);
+    return () => window.removeEventListener("storage", sync);
   }, []);
 
-  const toggleTheme = () => {
-    const next = theme === 'dark' ? 'light' : 'dark';
-    setTheme(next);
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem('site-theme', next);
-  };
+  useLayoutEffect(() => {
+    if (!preference) return;
+    const root = document.documentElement.dataset;
+    const skin = isAdmin ? "notebook" : preference.skin;
+    if (skin === "notebook") delete root.skin;
+    else root.skin = skin;
+    root.notebookMode = preference.mode;
+    root.theme = skins[skin].mode ?? preference.mode;
+  }, [isAdmin, preference]);
 
-  return <ThemeContext.Provider value={{ theme, toggleTheme }}>{children}</ThemeContext.Provider>;
+  const { skin, mode } = preference ?? { skin: "notebook", mode: "light" };
+  function update(next: ThemePreference, key: "skin" | "mode") {
+    setPreference(next);
+    try {
+      localStorage.setItem(
+        key === "skin" ? "site-skin" : "site-theme",
+        next[key],
+      );
+    } catch {
+      // Storage is optional.
+    }
+  }
+
+  return (
+    <ThemeContext.Provider
+      value={{
+        skin,
+        mode,
+        selectSkin: (skin) => update({ skin, mode }, "skin"),
+        selectMode: (mode) => update({ skin, mode }, "mode"),
+      }}
+    >
+      {children}
+    </ThemeContext.Provider>
+  );
 }
 
 export function useTheme() {

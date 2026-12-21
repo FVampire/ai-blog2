@@ -955,3 +955,28 @@
     padding: 28px 0 64px;
   }
 }
+
+html[data-skin] .shell {
+  --ink: var(--v6-ink);
+  --ink-2: var(--v6-muted);
+  --ink-3: var(--v6-muted);
+  --line: var(--v6-line);
+  --line-strong: var(--v6-line);
+  --surface: var(--v6-paper-2);
+  --surface-2: var(--v6-paper);
+  --surface-3: var(--v6-soft);
+  --r-sm: var(--tag-radius);
+  --r-md: var(--control-radius);
+  --r-xl: var(--panel-radius);
+  --shadow-card: var(--v6-shadow);
+}
+html[data-skin] .hero h1 { color: var(--on-page); font-family: var(--title-font); }
+html[data-skin] .hero h1 small, html[data-skin] .hero .description { color: var(--subtle); }
+html[data-skin] .workspace { background: var(--surface-fill); }
+html[data-skin] .buttonPrimary, html[data-skin] .segmentActive {
+  background: var(--selected-fill);
+  color: var(--selected-ink);
+  border-color: var(--selected-edge);
+  box-shadow: var(--selected-shadow);
+}
+html[data-skin="scifi"] .workspace, html[data-skin="scifi"] .button { corner-shape: bevel; }

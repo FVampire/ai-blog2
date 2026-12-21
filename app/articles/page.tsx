@@ -8,7 +8,6 @@ import ArticlesContent from "./ArticlesContent";
 import Footer from "../../components/Footer";
 import Header from "../../components/Header";
 import TagCloud from "../../components/TagCloud";
-import { formatDate } from "../../lib/format";
 import { PostCategoryRepository } from "../../lib/repositories/PostCategoryRepository";
 import { PostRepository } from "../../lib/repositories/PostRepository";
 
@@ -88,7 +87,7 @@ export default async function ArticlesPage({
     posts = result.data.map((row) => ({
       id: row.id,
       title: row.title,
-      date: formatDate(row.publishedAt),
+      date: row.publishedAt?.toISOString() ?? "",
       author: row.authorName || authorName,
       excerpt: row.excerpt,
       slug: row.slug,

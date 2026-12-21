@@ -5,7 +5,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 
-import { useTheme } from "../contexts/ThemeContext";
+import ThemePicker from "./ThemePicker";
 import {
   DEFAULT_PROJECT_NAV_LABEL,
   normalizeProjectNavLabel,
@@ -61,7 +61,6 @@ const Header: React.FC<HeaderProps> = ({
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
   const router = useRouter();
-  const { theme, toggleTheme } = useTheme();
 
   const projectsNavLabel = normalizeProjectNavLabel(
     propNavLabel ?? fetchedNavLabel,
@@ -160,14 +159,7 @@ const Header: React.FC<HeaderProps> = ({
           <kbd>Ctrl</kbd>
           <kbd>K</kbd>
         </button>
-        <button
-          type="button"
-          className="header-action theme-toggle"
-          onClick={toggleTheme}
-          aria-label={theme === "dark" ? "切换到浅色模式" : "切换到暗色模式"}
-        >
-          {theme === "dark" ? "☀" : "◔"}
-        </button>
+        <ThemePicker />
       </div>
 
       <button

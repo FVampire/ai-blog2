@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 
 import "../styles/globals.css";
 import "../styles/notebook-v6.css";
+import "../styles/themes.css";
 import { Providers } from "./providers";
+import { themeScript } from "../lib/site-theme";
 
 const SITE_NAME = "五月的火";
 const SITE_DESCRIPTION = "记录技术、设计与开发的个人博客";
@@ -51,11 +53,7 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" suppressHydrationWarning>
       <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('site-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()`,
-          }}
-        />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>
         <Providers>{children}</Providers>
